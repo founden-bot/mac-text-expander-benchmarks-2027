@@ -46,3 +46,8 @@ All 6 PDF reports and 4 structured CSV/JSON datasets are permanently archived on
 1. **16-App Mac Text Expander Pricing & Free vs One-Time Guide**: https://archive.org/details/slashtype-2026-2027-mac-text-expander-pricing-benchmark
 2. **TextExpander Team Renewal 3-Year TCO & Department Typing ROI**: https://archive.org/details/slashtype-2026-2027-textexpander-team-renewal-tco
 3. **Snippet Migration Compatibility Matrix & Multi-Mac Sync Architecture**: https://archive.org/details/slashtype-2026-2027-snippet-migration-sync-benchmark
+
+## Zenodo Permanent DOI & Technical Writeup
+
+- **Zenodo Open-Access Dataset & 6-PDF Suite (DOI `10.5281/zenodo.25140268`)**: https://zenodo.org/records/25140268 (https://doi.org/10.5281/zenodo.25140268)
+- **Hashnode Benchmark Summary**: https://slashtype.hashnode.dev/2026-2027-mac-text-expander-pricing-team-renewal-benchmark-16-apps-3-year-tco-free-pdfs-csvs
