@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2026-2027 Mac Snippet Migration & Placeholder Matrix | Slashtype Research</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+@page { size: Letter; margin: 0.55in 0.6in; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #F7F5F0;
+  color: #1C1917;
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.5;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.page {
+  background: #FFFFFF;
+  border: 1px solid #E5E0D6;
+  padding: 20px 26px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #BE301A;
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #1C1917;
+}
+.wordmark {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 16pt;
+  letter-spacing: -0.03em;
+}
+.wordmark span { color: #BE301A; }
+.meta-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #57534E;
+  text-align: right;
+}
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #BE301A;
+  margin: 0 0 6px 0;
+}
+h1 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 19pt;
+  line-height: 1.2;
+  margin: 0 0 10px 0;
+  color: #1C1917;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12pt;
+  margin: 20px 0 8px 0;
+  padding-top: 10px;
+  border-top: 1px solid #E5E0D6;
+  color: #1C1917;
+}
+h3 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10pt;
+  margin: 12px 0 4px 0;
+  color: #1C1917;
+}
+p { margin: 0 0 9px 0; color: #292524; }
+.lead { font-size: 11pt; color: #44403C; margin-bottom: 14px; }
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 14px 0 18px 0;
+}
+.kpi {
+  background: #F7F5F0;
+  border: 1px solid #E5E0D6;
+  border-left: 3px solid #BE301A;
+  padding: 10px 12px;
+}
+.kpi .label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  color: #57534E;
+}
+.kpi .val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14pt;
+  font-weight: 700;
+  color: #1C1917;
+  margin-top: 2px;
+}
+.kpi .sub { font-size: 8.5pt; color: #57534E; margin-top: 2px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 14px 0;
+  font-size: 9pt;
+}
+th {
+  background: #F7F5F0;
+  color: #1C1917;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: left;
+  padding: 7px 8px;
+  border: 1px solid #D6D0C4;
+}
+tr, .card, .callout, .cta-box, .kpi-grid, .chart-wrap { break-inside: avoid; page-break-inside: avoid; }
+td {
+  padding: 5px 7px;
+  border: 1px solid #E5E0D6;
+  vertical-align: top;
+}
+tr.highlight tr, .card, .callout, .cta-box, .kpi-grid, .chart-wrap { break-inside: avoid; page-break-inside: avoid; }
+td { background: #FDF4F2; font-weight: 600; }
+.num { font-family: 'JetBrains Mono', monospace; text-align: right; white-space: nowrap; }
+.callout {
+  background: #F7F5F0;
+  border: 1px solid #D6D0C4;
+  border-left: 4px solid #BE301A;
+  padding: 11px 14px;
+  margin: 14px 0;
+  font-size: 9.5pt;
+}
+.card-list { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
+.card {
+  border: 1px solid #E5E0D6;
+  background: #FAFAF8;
+  padding: 9px 12px;
+}
+.card-head {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: #1C1917;
+}
+.card-meta { font-family: 'JetBrains Mono', monospace; font-size: 8pt; color: #BE301A; margin-top: 2px; }
+.card-body { font-size: 9.2pt; color: #44403C; margin-top: 4px; }
+.cta-box {
+  background: #1C1917;
+  color: #F7F5F0;
+  padding: 14px 18px;
+  margin-top: 18px;
+}
+.cta-box h3 { color: #FFFFFF; margin: 0 0 6px 0; font-size: 11pt; }
+.cta-box p { color: #E7E5E4; margin: 0 0 8px 0; font-size: 9.5pt; }
+.cta-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.8pt;
+}
+.cta-links a { color: #FCA5A5; text-decoration: underline; }
+.footer {
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid #E5E0D6;
+  font-size: 8pt;
+  color: #78716C;
+  display: flex;
+  justify-content: space-between;
+}
+a { color: #BE301A; }
+.chart-wrap { margin: 12px 0 16px 0; border: 1px solid #E5E0D6; padding: 12px; background: #FAFAF8; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <a class="brand" href="https://slashtype.co/textexpander-alternative">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="20" fill="#BE301A" fill-opacity="0.12"/>
+  <path d="M72.5 24h15L55.5 104h-15z" fill="#BE301A"/>
+</svg>
+      <span class="wordmark"><span>/</span>slashtype</span>
+    </a>
+    <div class="meta-tag">
+      Slashtype Benchmark Series · 2026-2027<br>
+      Verified Dec 12, 2026 · CC BY 4.0 · Doc ST-BM-03
+    </div>
+  </div>
+  <p class="eyebrow">Benchmark Report 03 · Technical Migration Guide</p>
+  <h1>2026-2027 Mac Snippet Migration & Placeholder Matrix</h1>
+  <p class="lead">Format compatibility, placeholder translation, and clash-handling reference across TextExpander, Raycast, Alfred, Espanso, aText, Typinator, and macOS.</p>
+  
+<div class="kpi-grid">
+  <div class="kpi"><div class="label">Supported Source Formats</div><div class="val">7 Direct</div><div class="sub">CSV, XML, JSON, ZIP, YAML, TSV, plist</div></div>
+  <div class="kpi"><div class="label">Privacy Architecture</div><div class="val">100% Local</div><div class="sub">Browser converter uploads zero bytes</div></div>
+  <div class="kpi"><div class="label">Multi-File Merge</div><div class="val">Clash Preview</div><div class="sub">Inspect duplicates before saving</div></div>
+</div>
+<h2>1. Empirical Format & Placeholder Compatibility Matrix</h2>
+<div class="card-list"><div class="card"><div class="card-head">TextExpander (.csv / .textexpander (XML))</div><div class="card-meta">Direct Import: Yes</div><div class="card-body"><strong>Converted:</strong> %clipboard -> {clipboard}, %| -> {cursor}, %Y/%m/%d -> {date}<br><strong>Boundary:</strong> Interactive fill-in forms, JS/AppleScript, inline images</div></div>
+<div class="card"><div class="card-head">Raycast Snippets (Export Snippets (.json))</div><div class="card-meta">Direct Import: Yes</div><div class="card-body"><strong>Converted:</strong> {clipboard}, {cursor}, {date}, {time}, {uuid}<br><strong>Boundary:</strong> Raycast-only script commands</div></div>
+<div class="card"><div class="card-head">Alfred Snippets (.alfredsnippets (ZIP))</div><div class="card-meta">Direct Import: Yes</div><div class="card-body"><strong>Converted:</strong> Preserves collection prefix/suffix + {clipboard}, {cursor}, {date}<br><strong>Boundary:</strong> Alfred workflow script objects</div></div>
+<div class="card"><div class="card-head">Espanso (match/*.yml (YAML))</div><div class="card-meta">Direct Import: Yes</div><div class="card-body"><strong>Converted:</strong> {{date}}, clipboard, echo, $|$ cursor<br><strong>Boundary:</strong> Regex triggers, forms, shell extensions, images</div></div>
+<div class="card"><div class="card-head">aText (.csv)</div><div class="card-meta">Direct Import: Yes</div><div class="card-body"><strong>Converted:</strong> Plain-text snippets, multi-line bodies, labels<br><strong>Boundary:</strong> Editable fill-in fields, rich formatting, scripts</div></div>
+<div class="card"><div class="card-head">Typinator (.csv / .tsv)</div><div class="card-meta">Direct Import: Yes</div><div class="card-body"><strong>Converted:</strong> Plain-text expansions, multi-line bodies<br><strong>Boundary:</strong> Dropdown forms, images, AppleScript/Python macros</div></div>
+<div class="card"><div class="card-head">macOS Text Replacements (Text Substitutions.plist)</div><div class="card-meta">Direct Import: Yes</div><div class="card-body"><strong>Converted:</strong> Optional automatic / prefix (omw -> /omw) to stop misfires<br><strong>Boundary:</strong> N/A (all plain-text replacements import)</div></div>
+<div class="card"><div class="card-head">Typedesk / Text Blaze / PhraseExpress (CSV (keyword, text))</div><div class="card-meta">Direct Import: Via CSV</div><div class="card-body"><strong>Converted:</strong> Plain-text bodies & keywords<br><strong>Boundary:</strong> Proprietary JSON/pexdb formulas and forms</div></div>
+</div>
+<h2>2. Keyword Prefix Hygiene (Preventing Accidental Misfires)</h2>
+<p>Plain-word shortcuts such as <code>addr</code> or <code>omw</code> misfire inside ordinary typing when moved to an immediate-expansion engine. Slashtype's importer automatically offers a <code>/</code> prefix (turning <code>addr</code> into <code>/addr</code>) and expands only at word boundaries, preventing accidental triggers in email, chat, and terminals.</p>
+
+  <div class="cta-box">
+    <h3>Switch Ahead of Jan 1 SaaS Renewals</h3>
+    <p>Start free with 20 snippets on 1 Mac, unlock Personal Lifetime ($39 once for 5 Macs, zero subscription), or cover up to 25 team Macs for $240/year flat ($0 per extra seat). Direct import for TextExpander CSV/.textexpander, Raycast JSON, Alfred, Espanso YAML, and macOS .plist.</p>
+    <div class="cta-links">
+      <a href="https://slashtype.co/textexpander-alternative">TextExpander Alternative Guide</a>
+      <a href="https://slashtype.co/teams">Team Plan ($240/yr Flat, 25 Macs)</a>
+      <a href="https://slashtype.co/pricing">Solo Lifetime ($39 Once)</a>
+      <a href="https://slashtype.co/import-snippets">Free Browser Importer</a>
+      <a href="https://slashtype.co/text-expanders-for-mac">16-App Comparison</a>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Published by Slashtype (O-mega Enterprise, Inc.) · https://slashtype.co</span>
+    <span>License: CC BY 4.0 · Sources verified on each vendor pricing page Dec 2026</span>
+  </div>
+</div>
+</body>
+</html>
