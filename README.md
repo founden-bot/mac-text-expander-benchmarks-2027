@@ -38,3 +38,11 @@ Published by [Slashtype](https://slashtype.co/textexpander-alternative) (verifie
 ## License
 
 Creative Commons Attribution 4.0 International (CC BY 4.0). Attribution: Slashtype (https://slashtype.co/textexpander-alternative).
+
+## Permanent Open-Access Mirrors (Internet Archive, CC BY 4.0)
+
+All 6 PDF reports and 4 structured CSV/JSON datasets are permanently archived on the Internet Archive:
+
+1. **16-App Mac Text Expander Pricing & Free vs One-Time Guide**: https://archive.org/details/slashtype-2026-2027-mac-text-expander-pricing-benchmark
+2. **TextExpander Team Renewal 3-Year TCO & Department Typing ROI**: https://archive.org/details/slashtype-2026-2027-textexpander-team-renewal-tco
+3. **Snippet Migration Compatibility Matrix & Multi-Mac Sync Architecture**: https://archive.org/details/slashtype-2026-2027-snippet-migration-sync-benchmark
