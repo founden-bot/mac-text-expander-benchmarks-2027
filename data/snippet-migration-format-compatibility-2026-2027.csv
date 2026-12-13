@@ -1,0 +1,9 @@
+source_app,export_format,direct_import,placeholders_converted,not_imported
+TextExpander,.csv / .textexpander (XML),Yes,"%clipboard -> {clipboard}, %| -> {cursor}, %Y/%m/%d -> {date}","Interactive fill-in forms, JS/AppleScript, inline images"
+Raycast Snippets,Export Snippets (.json),Yes,"{clipboard}, {cursor}, {date}, {time}, {uuid}",Raycast-only script commands
+Alfred Snippets,.alfredsnippets (ZIP),Yes,"Preserves collection prefix/suffix + {clipboard}, {cursor}, {date}",Alfred workflow script objects
+Espanso,match/*.yml (YAML),Yes,"{{date}}, clipboard, echo, $|$ cursor","Regex triggers, forms, shell extensions, images"
+aText,.csv,Yes,"Plain-text snippets, multi-line bodies, labels","Editable fill-in fields, rich formatting, scripts"
+Typinator,.csv / .tsv,Yes,"Plain-text expansions, multi-line bodies","Dropdown forms, images, AppleScript/Python macros"
+macOS Text Replacements,Text Substitutions.plist,Yes,Optional automatic / prefix (omw -> /omw) to stop misfires,N/A (all plain-text replacements import)
+Typedesk / Text Blaze / PhraseExpress,"CSV (keyword, text)",Via CSV,Plain-text bodies & keywords,Proprietary JSON/pexdb formulas and forms
