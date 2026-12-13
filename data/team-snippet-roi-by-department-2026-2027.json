@@ -1,0 +1,56 @@
+{
+  "license": "CC BY 4.0",
+  "publisher": "Slashtype (https://slashtype.co)",
+  "verified_date": "2026-12-12",
+  "canonical_url": "https://slashtype.co/textexpander-alternative",
+  "rows": [
+    {
+      "department": "Customer Support Ops (Zendesk / Intercom / Front)",
+      "seats": 10,
+      "expansions_per_seat_day": 45,
+      "seconds_saved_per_expansion": 18,
+      "team_hours_saved_year": 585,
+      "hourly_cost_usd": 35,
+      "annual_payroll_reclaimed_usd": 20475,
+      "te_business_yr_usd": 1200,
+      "slashtype_team_yr_usd": 240,
+      "license_savings_yr_usd": 960
+    },
+    {
+      "department": "Technical Recruiting & Talent (LinkedIn / Greenhouse)",
+      "seats": 10,
+      "expansions_per_seat_day": 35,
+      "seconds_saved_per_expansion": 24,
+      "team_hours_saved_year": 607,
+      "hourly_cost_usd": 50,
+      "annual_payroll_reclaimed_usd": 30333,
+      "te_business_yr_usd": 1200,
+      "slashtype_team_yr_usd": 240,
+      "license_savings_yr_usd": 960
+    },
+    {
+      "department": "Clinical & Healthcare Admin (EHR / Patient Intake)",
+      "seats": 15,
+      "expansions_per_seat_day": 50,
+      "seconds_saved_per_expansion": 20,
+      "team_hours_saved_year": 1083,
+      "hourly_cost_usd": 40,
+      "annual_payroll_reclaimed_usd": 43333,
+      "te_business_yr_usd": 1800,
+      "slashtype_team_yr_usd": 240,
+      "license_savings_yr_usd": 1560
+    },
+    {
+      "department": "SaaS RevOps & Sales SDR (HubSpot / Salesforce / Gmail)",
+      "seats": 25,
+      "expansions_per_seat_day": 30,
+      "seconds_saved_per_expansion": 22,
+      "team_hours_saved_year": 1192,
+      "hourly_cost_usd": 45,
+      "annual_payroll_reclaimed_usd": 53625,
+      "te_business_yr_usd": 3000,
+      "slashtype_team_yr_usd": 240,
+      "license_savings_yr_usd": 2760
+    }
+  ]
+}
