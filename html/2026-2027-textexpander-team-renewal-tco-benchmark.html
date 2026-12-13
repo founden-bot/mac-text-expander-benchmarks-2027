@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2026-2027 TextExpander Business vs Flat-Rate Mac Team TCO | Slashtype Research</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+@page { size: Letter; margin: 0.55in 0.6in; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #F7F5F0;
+  color: #1C1917;
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.5;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.page {
+  background: #FFFFFF;
+  border: 1px solid #E5E0D6;
+  padding: 20px 26px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #BE301A;
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #1C1917;
+}
+.wordmark {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 16pt;
+  letter-spacing: -0.03em;
+}
+.wordmark span { color: #BE301A; }
+.meta-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #57534E;
+  text-align: right;
+}
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #BE301A;
+  margin: 0 0 6px 0;
+}
+h1 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 19pt;
+  line-height: 1.2;
+  margin: 0 0 10px 0;
+  color: #1C1917;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12pt;
+  margin: 20px 0 8px 0;
+  padding-top: 10px;
+  border-top: 1px solid #E5E0D6;
+  color: #1C1917;
+}
+h3 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10pt;
+  margin: 12px 0 4px 0;
+  color: #1C1917;
+}
+p { margin: 0 0 9px 0; color: #292524; }
+.lead { font-size: 11pt; color: #44403C; margin-bottom: 14px; }
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 14px 0 18px 0;
+}
+.kpi {
+  background: #F7F5F0;
+  border: 1px solid #E5E0D6;
+  border-left: 3px solid #BE301A;
+  padding: 10px 12px;
+}
+.kpi .label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  color: #57534E;
+}
+.kpi .val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14pt;
+  font-weight: 700;
+  color: #1C1917;
+  margin-top: 2px;
+}
+.kpi .sub { font-size: 8.5pt; color: #57534E; margin-top: 2px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 14px 0;
+  font-size: 9pt;
+}
+th {
+  background: #F7F5F0;
+  color: #1C1917;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: left;
+  padding: 7px 8px;
+  border: 1px solid #D6D0C4;
+}
+tr, .card, .callout, .cta-box, .kpi-grid, .chart-wrap { break-inside: avoid; page-break-inside: avoid; }
+td {
+  padding: 5px 7px;
+  border: 1px solid #E5E0D6;
+  vertical-align: top;
+}
+tr.highlight tr, .card, .callout, .cta-box, .kpi-grid, .chart-wrap { break-inside: avoid; page-break-inside: avoid; }
+td { background: #FDF4F2; font-weight: 600; }
+.num { font-family: 'JetBrains Mono', monospace; text-align: right; white-space: nowrap; }
+.callout {
+  background: #F7F5F0;
+  border: 1px solid #D6D0C4;
+  border-left: 4px solid #BE301A;
+  padding: 11px 14px;
+  margin: 14px 0;
+  font-size: 9.5pt;
+}
+.card-list { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
+.card {
+  border: 1px solid #E5E0D6;
+  background: #FAFAF8;
+  padding: 9px 12px;
+}
+.card-head {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: #1C1917;
+}
+.card-meta { font-family: 'JetBrains Mono', monospace; font-size: 8pt; color: #BE301A; margin-top: 2px; }
+.card-body { font-size: 9.2pt; color: #44403C; margin-top: 4px; }
+.cta-box {
+  background: #1C1917;
+  color: #F7F5F0;
+  padding: 14px 18px;
+  margin-top: 18px;
+}
+.cta-box h3 { color: #FFFFFF; margin: 0 0 6px 0; font-size: 11pt; }
+.cta-box p { color: #E7E5E4; margin: 0 0 8px 0; font-size: 9.5pt; }
+.cta-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.8pt;
+}
+.cta-links a { color: #FCA5A5; text-decoration: underline; }
+.footer {
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid #E5E0D6;
+  font-size: 8pt;
+  color: #78716C;
+  display: flex;
+  justify-content: space-between;
+}
+a { color: #BE301A; }
+.chart-wrap { margin: 12px 0 16px 0; border: 1px solid #E5E0D6; padding: 12px; background: #FAFAF8; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <a class="brand" href="https://slashtype.co/textexpander-alternative">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="20" fill="#BE301A" fill-opacity="0.12"/>
+  <path d="M72.5 24h15L55.5 104h-15z" fill="#BE301A"/>
+</svg>
+      <span class="wordmark"><span>/</span>slashtype</span>
+    </a>
+    <div class="meta-tag">
+      Slashtype Benchmark Series · 2026-2027<br>
+      Verified Dec 12, 2026 · CC BY 4.0 · Doc ST-BM-02
+    </div>
+  </div>
+  <p class="eyebrow">Benchmark Report 02 · CFO & IT Renewal Brief</p>
+  <h1>2026-2027 TextExpander Business vs Flat-Rate Mac Team TCO</h1>
+  <p class="lead">1-year and 3-year license cost comparison for 5, 10, 15, 25, and 50 Mac seats ahead of Jan 1 SaaS renewals.</p>
+  
+<div class="kpi-grid">
+  <div class="kpi"><div class="label">10-Seat Team Savings</div><div class="val">$960 / yr</div><div class="sub">$2,880 saved over 3 years vs TE Business</div></div>
+  <div class="kpi"><div class="label">25-Seat Team Savings</div><div class="val">$2,760 / yr</div><div class="sub">$8,280 saved over 3 years vs TE Business</div></div>
+  <div class="kpi"><div class="label">Rollout Time</div><div class="val">Under 10 min</div><div class="sub">1 CSV import + 1 Terminal key per Mac</div></div>
+</div>
+<div class="chart-wrap">
+  <p style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;font-weight:700;margin:0 0 8px 0;color:#1C1917;">3-YEAR TOTAL COST FOR A 25-MAC TEAM (USD, VERIFIED DEC 2026)</p>
+  <svg width="100%" height="126" viewBox="0 0 680 126" xmlns="http://www.w3.org/2000/svg">
+    <text x="0" y="20" font-family="JetBrains Mono, monospace" font-size="11" fill="#1C1917">TextExpander Business</text>
+    <rect x="180" y="7" width="420" height="18" fill="#A8A29E"/>
+    <text x="608" y="20" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#1C1917">$9,000</text>
+
+    <text x="0" y="50" font-family="JetBrains Mono, monospace" font-size="11" fill="#1C1917">Raycast Pro (25 seats)</text>
+    <rect x="180" y="37" width="336" height="18" fill="#A8A29E"/>
+    <text x="524" y="50" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#1C1917">$7,200</text>
+
+    <text x="0" y="80" font-family="JetBrains Mono, monospace" font-size="11" fill="#1C1917">Typedesk Premium</text>
+    <rect x="180" y="67" width="210" height="18" fill="#A8A29E"/>
+    <text x="398" y="80" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#1C1917">$4,500</text>
+
+    <text x="0" y="110" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#BE301A">Slashtype Team (Flat)</text>
+    <rect x="180" y="97" width="34" height="18" fill="#BE301A"/>
+    <text x="222" y="110" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#BE301A">$720 (saves $8,280)</text>
+  </svg>
+</div>
+<h2>1. Multi-Seat 1-Year and 3-Year Cost Comparison (USD)</h2>
+<table>
+  <thead><tr><th>Team Size</th><th class="num">TE Bus. Yr 1</th><th class="num">TE Bus. 3 Yr</th><th class="num">Slashtype Yr 1</th><th class="num">Slashtype 3 Yr</th><th class="num">3-Yr Savings</th></tr></thead>
+  <tbody><tr><td>Solo Mac Power User</td><td class="num">$60</td><td class="num">$180</td><td class="num">$39</td><td class="num">$39</td><td class="num" style="color:#BE301A;font-weight:700;">$141</td></tr>
+<tr><td>Small Mac Team (5 Macs)</td><td class="num">$600</td><td class="num">$1,800</td><td class="num">$240</td><td class="num">$720</td><td class="num" style="color:#BE301A;font-weight:700;">$1,080</td></tr>
+<tr><td>Support / Recruiting Pod (10 Macs)</td><td class="num">$1,200</td><td class="num">$3,600</td><td class="num">$240</td><td class="num">$720</td><td class="num" style="color:#BE301A;font-weight:700;">$2,880</td></tr>
+<tr><td>Mid-Size Ops Team (15 Macs)</td><td class="num">$1,800</td><td class="num">$5,400</td><td class="num">$240</td><td class="num">$720</td><td class="num" style="color:#BE301A;font-weight:700;">$4,680</td></tr>
+<tr><td>Full Team Library (25 Macs)</td><td class="num">$3,000</td><td class="num">$9,000</td><td class="num">$240</td><td class="num">$720</td><td class="num" style="color:#BE301A;font-weight:700;">$8,280</td></tr>
+<tr><td>Two Team Libraries (50 Macs)</td><td class="num">$6,000</td><td class="num">$18,000</td><td class="num">$480</td><td class="num">$1,440</td><td class="num" style="color:#BE301A;font-weight:700;">$16,560</td></tr>
+</tbody>
+</table>
+<h2>2. Jan 1 SaaS Renewal Migration Checklist for Ops & IT</h2>
+<div class="card-list">
+  <div class="card"><div class="card-head">Step 1: Export Shared TextExpander Groups (2 minutes)</div><div class="card-body">Open textexpander.com &gt; Import / Export and export each shared support, recruiting, or clinical group as CSV or .textexpander XML.</div></div>
+  <div class="card"><div class="card-head">Step 2: Preview Clashes Locally & Import Once</div><div class="card-body">Drop all files at once into <a href="https://slashtype.co/import-snippets">slashtype.co/import-snippets</a>. %clipboard, %| cursor, and date macros translate automatically; duplicates are flagged before saving.</div></div>
+  <div class="card"><div class="card-head">Step 3: Connect Up to 25 Team Macs Without Sharing Passwords</div><div class="card-body">Generate a 24-hour install command on your Macs page and run it on each teammate Mac (or distribute the Apple-notarized DMG). Edits propagate to connected Macs within ~15 seconds and keep working offline.</div></div>
+</div>
+
+  <div class="cta-box">
+    <h3>Switch Ahead of Jan 1 SaaS Renewals</h3>
+    <p>Start free with 20 snippets on 1 Mac, unlock Personal Lifetime ($39 once for 5 Macs, zero subscription), or cover up to 25 team Macs for $240/year flat ($0 per extra seat). Direct import for TextExpander CSV/.textexpander, Raycast JSON, Alfred, Espanso YAML, and macOS .plist.</p>
+    <div class="cta-links">
+      <a href="https://slashtype.co/textexpander-alternative">TextExpander Alternative Guide</a>
+      <a href="https://slashtype.co/teams">Team Plan ($240/yr Flat, 25 Macs)</a>
+      <a href="https://slashtype.co/pricing">Solo Lifetime ($39 Once)</a>
+      <a href="https://slashtype.co/import-snippets">Free Browser Importer</a>
+      <a href="https://slashtype.co/text-expanders-for-mac">16-App Comparison</a>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Published by Slashtype (O-mega Enterprise, Inc.) · https://slashtype.co</span>
+    <span>License: CC BY 4.0 · Sources verified on each vendor pricing page Dec 2026</span>
+  </div>
+</div>
+</body>
+</html>
