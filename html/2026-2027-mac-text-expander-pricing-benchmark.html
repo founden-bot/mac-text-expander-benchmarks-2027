@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2026-2027 Mac Text Expander Pricing & Sync Benchmark (16 Apps) | Slashtype Research</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+@page { size: Letter; margin: 0.55in 0.6in; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #F7F5F0;
+  color: #1C1917;
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.5;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.page {
+  background: #FFFFFF;
+  border: 1px solid #E5E0D6;
+  padding: 20px 26px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #BE301A;
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #1C1917;
+}
+.wordmark {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 16pt;
+  letter-spacing: -0.03em;
+}
+.wordmark span { color: #BE301A; }
+.meta-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #57534E;
+  text-align: right;
+}
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #BE301A;
+  margin: 0 0 6px 0;
+}
+h1 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 19pt;
+  line-height: 1.2;
+  margin: 0 0 10px 0;
+  color: #1C1917;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12pt;
+  margin: 20px 0 8px 0;
+  padding-top: 10px;
+  border-top: 1px solid #E5E0D6;
+  color: #1C1917;
+}
+h3 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10pt;
+  margin: 12px 0 4px 0;
+  color: #1C1917;
+}
+p { margin: 0 0 9px 0; color: #292524; }
+.lead { font-size: 11pt; color: #44403C; margin-bottom: 14px; }
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 14px 0 18px 0;
+}
+.kpi {
+  background: #F7F5F0;
+  border: 1px solid #E5E0D6;
+  border-left: 3px solid #BE301A;
+  padding: 10px 12px;
+}
+.kpi .label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  color: #57534E;
+}
+.kpi .val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14pt;
+  font-weight: 700;
+  color: #1C1917;
+  margin-top: 2px;
+}
+.kpi .sub { font-size: 8.5pt; color: #57534E; margin-top: 2px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 14px 0;
+  font-size: 9pt;
+}
+th {
+  background: #F7F5F0;
+  color: #1C1917;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: left;
+  padding: 7px 8px;
+  border: 1px solid #D6D0C4;
+}
+tr, .card, .callout, .cta-box, .kpi-grid, .chart-wrap { break-inside: avoid; page-break-inside: avoid; }
+td {
+  padding: 5px 7px;
+  border: 1px solid #E5E0D6;
+  vertical-align: top;
+}
+tr.highlight tr, .card, .callout, .cta-box, .kpi-grid, .chart-wrap { break-inside: avoid; page-break-inside: avoid; }
+td { background: #FDF4F2; font-weight: 600; }
+.num { font-family: 'JetBrains Mono', monospace; text-align: right; white-space: nowrap; }
+.callout {
+  background: #F7F5F0;
+  border: 1px solid #D6D0C4;
+  border-left: 4px solid #BE301A;
+  padding: 11px 14px;
+  margin: 14px 0;
+  font-size: 9.5pt;
+}
+.card-list { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
+.card {
+  border: 1px solid #E5E0D6;
+  background: #FAFAF8;
+  padding: 9px 12px;
+}
+.card-head {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: #1C1917;
+}
+.card-meta { font-family: 'JetBrains Mono', monospace; font-size: 8pt; color: #BE301A; margin-top: 2px; }
+.card-body { font-size: 9.2pt; color: #44403C; margin-top: 4px; }
+.cta-box {
+  background: #1C1917;
+  color: #F7F5F0;
+  padding: 14px 18px;
+  margin-top: 18px;
+}
+.cta-box h3 { color: #FFFFFF; margin: 0 0 6px 0; font-size: 11pt; }
+.cta-box p { color: #E7E5E4; margin: 0 0 8px 0; font-size: 9.5pt; }
+.cta-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.8pt;
+}
+.cta-links a { color: #FCA5A5; text-decoration: underline; }
+.footer {
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid #E5E0D6;
+  font-size: 8pt;
+  color: #78716C;
+  display: flex;
+  justify-content: space-between;
+}
+a { color: #BE301A; }
+.chart-wrap { margin: 12px 0 16px 0; border: 1px solid #E5E0D6; padding: 12px; background: #FAFAF8; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <a class="brand" href="https://slashtype.co/textexpander-alternative">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="20" fill="#BE301A" fill-opacity="0.12"/>
+  <path d="M72.5 24h15L55.5 104h-15z" fill="#BE301A"/>
+</svg>
+      <span class="wordmark"><span>/</span>slashtype</span>
+    </a>
+    <div class="meta-tag">
+      Slashtype Benchmark Series · 2026-2027<br>
+      Verified Dec 12, 2026 · CC BY 4.0 · Doc ST-BM-01
+    </div>
+  </div>
+  <p class="eyebrow">Benchmark Report 01 · Pricing Audit</p>
+  <h1>2026-2027 Mac Text Expander Pricing & Sync Benchmark (16 Apps)</h1>
+  <p class="lead">Independent side-by-side price verification across 16 macOS text expanders for solo buyers and 2027 team SaaS renewals.</p>
+  
+<div class="kpi-grid">
+  <div class="kpi"><div class="label">Apps Audited</div><div class="val">16 Mac Tools</div><div class="sub">Read on each vendor page Dec 2026</div></div>
+  <div class="kpi"><div class="label">Solo 3-Yr Cost (Slashtype)</div><div class="val">$39 Once</div><div class="sub">vs $180 TextExpander Pro (saves $141)</div></div>
+  <div class="kpi"><div class="label">25-Mac Team / Year</div><div class="val">$240 Flat</div><div class="sub">vs $3,000 TextExpander Business</div></div>
+</div>
+<h2>1. Verified 2026-2027 Pricing Table (16 Mac Text Expanders)</h2>
+<table>
+  <thead><tr><th>App</th><th>Pricing Model</th><th class="num">Solo Yr 1</th><th class="num">Solo 3 Yr</th><th class="num">25-Seat / Yr</th></tr></thead>
+  <tbody><tr class="highlight"><td>Slashtype</td><td>Freemium / One-time / Flat Team</td><td class="num">$39</td><td class="num">$39</td><td class="num">$240</td></tr>
+<tr><td>TextExpander</td><td>Subscription per user</td><td class="num">$60</td><td class="num">$180</td><td class="num">$3,000</td></tr>
+<tr><td>Raycast Snippets (Pro Sync)</td><td>Freemium / Subscription per user</td><td class="num">$96</td><td class="num">$288</td><td class="num">$2,400</td></tr>
+<tr><td>Typedesk</td><td>Freemium / Subscription per user</td><td class="num">$60</td><td class="num">$180</td><td class="num">$1,500</td></tr>
+<tr><td>Text Blaze</td><td>Freemium / Subscription per user</td><td class="num">$35.88</td><td class="num">$107.64</td><td class="num">$2,097</td></tr>
+<tr><td>Typinator</td><td>One-time (per major) or Subscription</td><td class="num">$59.99</td><td class="num">$59.99</td><td class="num">Custom / N/A</td></tr>
+<tr><td>aText</td><td>One-time or Annual</td><td class="num">$29.99</td><td class="num">$29.99</td><td class="num">Custom / N/A</td></tr>
+<tr><td>Alfred Powerpack</td><td>One-time (GBP 40 / GBP 70 Mega)</td><td class="num">$51</td><td class="num">$51</td><td class="num">Custom / N/A</td></tr>
+<tr><td>Keyboard Maestro</td><td>One-time (v11)</td><td class="num">$36</td><td class="num">$36</td><td class="num">Custom / N/A</td></tr>
+<tr><td>Rocket Typist</td><td>Freemium / One-time</td><td class="num">$19.95</td><td class="num">$19.95</td><td class="num">Custom / N/A</td></tr>
+<tr><td>TypeSnap</td><td>One-time</td><td class="num">$17.99</td><td class="num">$17.99</td><td class="num">Custom / N/A</td></tr>
+<tr><td>TypeFire</td><td>Freemium / One-time Pro</td><td class="num">$15</td><td class="num">$15</td><td class="num">Custom / N/A</td></tr>
+<tr><td>TypeIt4Me</td><td>One-time</td><td class="num">Custom / N/A</td><td class="num">Custom / N/A</td><td class="num">Custom / N/A</td></tr>
+<tr><td>PhraseExpress</td><td>Freeware / One-time tiers</td><td class="num">Custom / N/A</td><td class="num">Custom / N/A</td><td class="num">Custom / N/A</td></tr>
+<tr><td>Espanso</td><td>Free & Open Source (GPL-3.0)</td><td class="num">$0</td><td class="num">$0</td><td class="num">$0</td></tr>
+<tr><td>macOS Text Replacements</td><td>Built-in Free</td><td class="num">$0</td><td class="num">$0</td><td class="num">$0</td></tr>
+</tbody>
+</table>
+<h2>2. Key Findings for 2027 SaaS Renewal Buyers</h2>
+<div class="callout">
+  <strong>Per-seat subscriptions multiply fast:</strong> TextExpander Pro ($60/yr) and Business ($120/user/yr) charge every seat every year. Switching a 10-person Mac team to Slashtype Team ($240/yr flat for up to 25 Macs) saves <strong>$960/year ($2,880 over 3 years)</strong>; a 25-person team saves <strong>$2,760/year ($8,280 over 3 years)</strong>.
+</div>
+<p><strong>Honest scope boundary:</strong> TextExpander and Typinator remain better choices if you require interactive fill-in forms, shell/JS scripts, inline images, or native Windows/iOS apps. For teams and solo Mac users typing plain-text snippets with <code>{clipboard}</code>, <code>{cursor}</code>, and date placeholders across multiple Macs, Slashtype removes recurring per-seat fees and folder-sync maintenance.</p>
+
+  <div class="cta-box">
+    <h3>Switch Ahead of Jan 1 SaaS Renewals</h3>
+    <p>Start free with 20 snippets on 1 Mac, unlock Personal Lifetime ($39 once for 5 Macs, zero subscription), or cover up to 25 team Macs for $240/year flat ($0 per extra seat). Direct import for TextExpander CSV/.textexpander, Raycast JSON, Alfred, Espanso YAML, and macOS .plist.</p>
+    <div class="cta-links">
+      <a href="https://slashtype.co/textexpander-alternative">TextExpander Alternative Guide</a>
+      <a href="https://slashtype.co/teams">Team Plan ($240/yr Flat, 25 Macs)</a>
+      <a href="https://slashtype.co/pricing">Solo Lifetime ($39 Once)</a>
+      <a href="https://slashtype.co/import-snippets">Free Browser Importer</a>
+      <a href="https://slashtype.co/text-expanders-for-mac">16-App Comparison</a>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Published by Slashtype (O-mega Enterprise, Inc.) · https://slashtype.co</span>
+    <span>License: CC BY 4.0 · Sources verified on each vendor pricing page Dec 2026</span>
+  </div>
+</div>
+</body>
+</html>
