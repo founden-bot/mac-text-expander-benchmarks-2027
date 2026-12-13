@@ -1,0 +1,64 @@
+{
+  "license": "CC BY 4.0",
+  "publisher": "Slashtype (https://slashtype.co)",
+  "verified_date": "2026-12-12",
+  "canonical_url": "https://slashtype.co/textexpander-alternative",
+  "rows": [
+    {
+      "source_app": "TextExpander",
+      "export_format": ".csv / .textexpander (XML)",
+      "direct_import": "Yes",
+      "placeholders_converted": "%clipboard -> {clipboard}, %| -> {cursor}, %Y/%m/%d -> {date}",
+      "not_imported": "Interactive fill-in forms, JS/AppleScript, inline images"
+    },
+    {
+      "source_app": "Raycast Snippets",
+      "export_format": "Export Snippets (.json)",
+      "direct_import": "Yes",
+      "placeholders_converted": "{clipboard}, {cursor}, {date}, {time}, {uuid}",
+      "not_imported": "Raycast-only script commands"
+    },
+    {
+      "source_app": "Alfred Snippets",
+      "export_format": ".alfredsnippets (ZIP)",
+      "direct_import": "Yes",
+      "placeholders_converted": "Preserves collection prefix/suffix + {clipboard}, {cursor}, {date}",
+      "not_imported": "Alfred workflow script objects"
+    },
+    {
+      "source_app": "Espanso",
+      "export_format": "match/*.yml (YAML)",
+      "direct_import": "Yes",
+      "placeholders_converted": "{{date}}, clipboard, echo, $|$ cursor",
+      "not_imported": "Regex triggers, forms, shell extensions, images"
+    },
+    {
+      "source_app": "aText",
+      "export_format": ".csv",
+      "direct_import": "Yes",
+      "placeholders_converted": "Plain-text snippets, multi-line bodies, labels",
+      "not_imported": "Editable fill-in fields, rich formatting, scripts"
+    },
+    {
+      "source_app": "Typinator",
+      "export_format": ".csv / .tsv",
+      "direct_import": "Yes",
+      "placeholders_converted": "Plain-text expansions, multi-line bodies",
+      "not_imported": "Dropdown forms, images, AppleScript/Python macros"
+    },
+    {
+      "source_app": "macOS Text Replacements",
+      "export_format": "Text Substitutions.plist",
+      "direct_import": "Yes",
+      "placeholders_converted": "Optional automatic / prefix (omw -> /omw) to stop misfires",
+      "not_imported": "N/A (all plain-text replacements import)"
+    },
+    {
+      "source_app": "Typedesk / Text Blaze / PhraseExpress",
+      "export_format": "CSV (keyword, text)",
+      "direct_import": "Via CSV",
+      "placeholders_converted": "Plain-text bodies & keywords",
+      "not_imported": "Proprietary JSON/pexdb formulas and forms"
+    }
+  ]
+}
