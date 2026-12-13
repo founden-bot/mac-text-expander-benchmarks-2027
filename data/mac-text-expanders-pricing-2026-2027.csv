@@ -1,0 +1,17 @@
+app,pricing_model,free_tier,solo_1yr_usd,solo_3yr_usd,team_10_1yr_usd,team_25_1yr_usd,team_25_3yr_usd,sync_method,platforms,checked,source
+Slashtype,Freemium / One-time / Flat Team,"20 snippets, 1 Mac",39,39,240,240,720,Built-in cloud sync (any Apple ID) + offline cache,"macOS 13+, Edge/browser extension",2026-12-12,slashtype.co/pricing
+TextExpander,Subscription per user,5 active snippets (1 swap / 2 wks),60,180,1200,3000,9000,Vendor cloud account,"Mac, Windows, Chrome, iOS, Android",2026-12-12,textexpander.com/pricing
+Raycast Snippets (Pro Sync),Freemium / Subscription per user,Snippets free on 1 Mac,96,288,960,2400,7200,Raycast Pro Cloud Sync ($96/yr),macOS,2026-12-02,raycast.com/pricing
+Typedesk,Freemium / Subscription per user,50 uses/week (single user),60,180,600,1500,4500,Vendor cloud account,"Mac, Windows, browser extensions",2026-12-11,typedesk.com/pricing
+Text Blaze,Freemium / Subscription per user,Limited snippets,35.88,107.64,838.8,2097,6291,Vendor cloud account,"Chrome, Mac, Windows",2026-12-02,blaze.today/plans
+Typinator,One-time (per major) or Subscription,30-day trial,59.99,59.99,,,,User iCloud / Dropbox / OneDrive / NAS folder,macOS (Win/iOS on subscription),2026-12-02,ergonis.com/en/typinator
+aText,One-time or Annual,21-day trial,29.99,29.99,,,,User iCloud / Dropbox / Google Drive folder,"Mac, Windows",2026-11-30,trankynam.com/atext
+Alfred Powerpack,One-time (GBP 40 / GBP 70 Mega),No snippets on free,51,51,,,,User Dropbox / iCloud preferences folder,macOS,2026-12-02,alfredapp.com/shop
+Keyboard Maestro,One-time (v11),Free trial,36,36,,,,Shared macro sync file,macOS,2026-12-03,keyboardmaestro.com
+Rocket Typist,Freemium / One-time,10 snippets,19.95,19.95,,,,iCloud (same Apple ID),"macOS 14+, iOS, iPadOS",2026-12-02,witt-software.com/en/rockettypist
+TypeSnap,One-time,7-day trial,17.99,17.99,,,,Optional iCloud (same Apple ID),macOS 26+,2026-12-12,typesnap.app
+TypeFire,Freemium / One-time Pro,Text expansion free,15,15,,,,iCloud Drive (same Apple ID),"macOS 13+, Chrome/Edge/Brave",2026-12-12,typefire.app
+TypeIt4Me,One-time,None,,,,,,iCloud Drive / Dropbox / network folder,"macOS 12.4+, separate iOS",2026-12-02,ettoresoftware.store
+PhraseExpress,Freeware / One-time tiers,Personal freeware (limits),,,,,,iCloud / Dropbox / ownCloud / NAS / SQL,"Mac, Windows, iOS",2026-12-02,phraseexpress.com/mac
+Espanso,Free & Open Source (GPL-3.0),Unlimited (YAML config),0,0,0,0,0,Manual folder symlink to cloud drive or Git,"Mac, Windows, Linux",2026-11-30,espanso.org/docs
+macOS Text Replacements,Built-in Free,Built into macOS,0,0,0,0,0,iCloud (same Apple ID; skips many terminals/editors),"macOS, iOS, iPadOS",2026-11-30,Apple Mac User Guide
