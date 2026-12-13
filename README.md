@@ -1,2 +1,40 @@
-# mac-text-expander-benchmarks-2027
-2026-2027 Mac Text Expander Pricing, 3-Year Team TCO, Snippet Migration &amp; Multi-Mac Sync Benchmarks (6 PDFs + CC BY 4.0 CSV/JSON Datasets)
+# 2026-2027 Mac Text Expander Pricing, Migration & Team TCO Benchmarks
+
+Open-access 2026-2027 benchmark reports (6 printable PDFs) and CC BY 4.0 structured datasets (CSV & JSON) comparing **16 macOS text expanders**, **3-year per-seat vs flat-rate team TCO** ahead of Jan 1 SaaS renewals, **snippet migration format compatibility**, **departmental typing ROI**, and **multi-Mac sync architecture**.
+
+Published by [Slashtype](https://slashtype.co/textexpander-alternative) (verified directly on each vendor's pricing page on December 12, 2026).
+
+- **Live Web Index (GitHub Pages):** https://founden-bot.github.io/mac-text-expander-benchmarks-2027/
+- **TextExpander Alternative for Mac ($39 once / $240/yr flat Team):** https://slashtype.co/textexpander-alternative
+- **All 16 Mac Text Expanders Compared:** https://slashtype.co/text-expanders-for-mac
+- **Team Plan Checkout ($240/yr flat for up to 25 Macs):** https://slashtype.co/teams
+- **Solo Lifetime Checkout ($39 once for up to 5 Macs):** https://slashtype.co/pricing
+- **Free 100% Local Browser Snippet Importer:** https://slashtype.co/import-snippets
+
+## 6 Downloadable Benchmark PDFs (Slashtype House Styling, CC BY 4.0)
+
+1. [2026-2027 Mac Text Expander Pricing & Sync Benchmark (16 Apps)](./pdfs/2026-2027-mac-text-expander-pricing-benchmark.pdf)
+2. [2026-2027 TextExpander Business vs Flat-Rate Mac Team TCO (5 to 50 Seats)](./pdfs/2026-2027-textexpander-team-renewal-tco-benchmark.pdf)
+3. [2026-2027 Mac Snippet Migration & Placeholder Compatibility Matrix](./pdfs/2026-2027-snippet-migration-compatibility-matrix.pdf)
+4. [2026-2027 Support Ops, Recruiting, Clinical Admin & RevOps Snippet ROI](./pdfs/2026-2027-support-recruiting-clinic-ops-typing-roi.pdf)
+5. [2026-2027 Multi-Mac Snippet Sync & Security Architecture Benchmark](./pdfs/2026-2027-multi-mac-snippet-sync-architecture-benchmark.pdf)
+6. [2026-2027 Free & One-Time Mac Text Expanders Guide (No Subscription)](./pdfs/2026-2027-free-vs-onetime-mac-text-expanders-guide.pdf)
+
+## 4 Open Structured Datasets (CSV & JSON)
+
+- `data/mac-text-expanders-pricing-2026-2027.csv` / `.json`
+- `data/textexpander-vs-slashtype-3yr-team-tco-2026-2027.csv` / `.json`
+- `data/snippet-migration-format-compatibility-2026-2027.csv` / `.json`
+- `data/team-snippet-roi-by-department-2026-2027.csv` / `.json`
+
+## Summary: 3-Year Cost Comparison (Verified Dec 12, 2026)
+
+| Segment | TextExpander (3 Yr) | Raycast Pro (3 Yr) | Slashtype (3 Yr) | 3-Yr Savings vs TextExpander |
+| --- | ---: | ---: | ---: | ---: |
+| 1 Solo Mac User (Pro / Lifetime) | $180 | $288 | **$39 once** | **$141** |
+| 10-Mac Team (Business / Flat Team) | $3,600 | $2,880 | **$720** | **$2,880** |
+| 25-Mac Team (Business / Flat Team) | $9,000 | $7,200 | **$720** | **$8,280** |
+
+## License
+
+Creative Commons Attribution 4.0 International (CC BY 4.0). Attribution: Slashtype (https://slashtype.co/textexpander-alternative).
