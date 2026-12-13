@@ -1,0 +1,5 @@
+department,seats,expansions_per_seat_day,seconds_saved_per_expansion,team_hours_saved_year,hourly_cost_usd,annual_payroll_reclaimed_usd,te_business_yr_usd,slashtype_team_yr_usd,license_savings_yr_usd
+Customer Support Ops (Zendesk / Intercom / Front),10,45,18,585,35,20475,1200,240,960
+Technical Recruiting & Talent (LinkedIn / Greenhouse),10,35,24,607,50,30333,1200,240,960
+Clinical & Healthcare Admin (EHR / Patient Intake),15,50,20,1083,40,43333,1800,240,1560
+SaaS RevOps & Sales SDR (HubSpot / Salesforce / Gmail),25,30,22,1192,45,53625,3000,240,2760
