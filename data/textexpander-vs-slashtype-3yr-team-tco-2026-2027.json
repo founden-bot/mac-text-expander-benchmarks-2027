@@ -1,0 +1,74 @@
+{
+  "license": "CC BY 4.0",
+  "publisher": "Slashtype (https://slashtype.co)",
+  "verified_date": "2026-12-12",
+  "canonical_url": "https://slashtype.co/textexpander-alternative",
+  "rows": [
+    {
+      "seats": 1,
+      "segment": "Solo Mac Power User",
+      "textexpander_1yr": 60,
+      "textexpander_3yr": 180,
+      "raycast_pro_1yr": 96,
+      "raycast_pro_3yr": 288,
+      "slashtype_1yr": 39,
+      "slashtype_3yr": 39,
+      "savings_vs_te_3yr": 141
+    },
+    {
+      "seats": 5,
+      "segment": "Small Mac Team (5 Macs)",
+      "textexpander_1yr": 600,
+      "textexpander_3yr": 1800,
+      "raycast_pro_1yr": 480,
+      "raycast_pro_3yr": 1440,
+      "slashtype_1yr": 240,
+      "slashtype_3yr": 720,
+      "savings_vs_te_3yr": 1080
+    },
+    {
+      "seats": 10,
+      "segment": "Support / Recruiting Pod (10 Macs)",
+      "textexpander_1yr": 1200,
+      "textexpander_3yr": 3600,
+      "raycast_pro_1yr": 960,
+      "raycast_pro_3yr": 2880,
+      "slashtype_1yr": 240,
+      "slashtype_3yr": 720,
+      "savings_vs_te_3yr": 2880
+    },
+    {
+      "seats": 15,
+      "segment": "Mid-Size Ops Team (15 Macs)",
+      "textexpander_1yr": 1800,
+      "textexpander_3yr": 5400,
+      "raycast_pro_1yr": 1440,
+      "raycast_pro_3yr": 4320,
+      "slashtype_1yr": 240,
+      "slashtype_3yr": 720,
+      "savings_vs_te_3yr": 4680
+    },
+    {
+      "seats": 25,
+      "segment": "Full Team Library (25 Macs)",
+      "textexpander_1yr": 3000,
+      "textexpander_3yr": 9000,
+      "raycast_pro_1yr": 2400,
+      "raycast_pro_3yr": 7200,
+      "slashtype_1yr": 240,
+      "slashtype_3yr": 720,
+      "savings_vs_te_3yr": 8280
+    },
+    {
+      "seats": 50,
+      "segment": "Two Team Libraries (50 Macs)",
+      "textexpander_1yr": 6000,
+      "textexpander_3yr": 18000,
+      "raycast_pro_1yr": 4800,
+      "raycast_pro_3yr": 14400,
+      "slashtype_1yr": 480,
+      "slashtype_3yr": 1440,
+      "savings_vs_te_3yr": 16560
+    }
+  ]
+}
