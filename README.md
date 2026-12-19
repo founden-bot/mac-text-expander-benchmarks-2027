@@ -52,3 +52,9 @@ All 6 PDF reports and 4 structured CSV/JSON datasets are permanently archived on
 
 - **Zenodo Open-Access Dataset & 6-PDF Suite (DOI `10.5281/zenodo.25140268`)**: https://zenodo.org/records/25140268 (https://doi.org/10.5281/zenodo.25140268)
 - **Hashnode Benchmark Summary**: https://slashtype.hashnode.dev/2026-2027-mac-text-expander-pricing-team-renewal-benchmark-16-apps-3-year-tco-free-pdfs-csvs
+
+## Official Slashtype 0.3.3 Releases & Localized Guides
+
+- **Flagship Releases Repo & v0.3.3 Changelog:** [founden-bot/slashtype](https://github.com/founden-bot/slashtype) ([v0.3.3 Release](https://github.com/founden-bot/slashtype/releases/tag/v0.3.3))
+- **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
+- **Localized TextExpander Switcher Guides:** [English](https://slashtype.co/textexpander-alternative) | [Deutsch](https://slashtype.co/de/textexpander-alternative-mac) | [Français](https://slashtype.co/fr/alternative-textexpander-mac) | [Español](https://slashtype.co/es/alternativa-textexpander-mac) | [Nederlands](https://slashtype.co/nl/textexpander-alternatief-mac) | [日本語](https://slashtype.co/ja/textexpander-mac)
