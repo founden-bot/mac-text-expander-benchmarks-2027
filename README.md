@@ -1,6 +1,6 @@
 # 2026-2027 Mac Text Expander Pricing, Migration & Team TCO Benchmarks
 
-> **Now Live on Setapp & Native Desktop App v0.3.3 (18 Dec 2026):** [Slashtype for Mac is live on Setapp](https://setapp.com/apps/slashtype) (full unlimited library included with Setapp), direct Apple-notarized Swift Mac desktop app + menu bar companion ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co); `brew install --cask founden-bot/slashtype/slashtype`), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
+> **Now Live on Setapp & Native Desktop App v0.3.4 (18 Dec 2026):** [Slashtype for Mac is live on Setapp](https://setapp.com/apps/slashtype) (full unlimited library included with Setapp), direct Apple-notarized Swift Mac desktop app + menu bar companion ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co); `brew install --cask founden-bot/slashtype/slashtype`), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
 Open-access 2026-2027 benchmark reports (6 printable PDFs) and CC BY 4.0 structured datasets (CSV & JSON) comparing **16 macOS text expanders**, **3-year per-seat vs flat-rate team TCO** ahead of Jan 1 SaaS renewals, **snippet migration format compatibility**, **departmental typing ROI**, and **multi-Mac sync architecture**.
 
 Published by [Slashtype](https://slashtype.co/textexpander-alternative) (verified directly on each vendor's pricing page on December 12, 2026).
@@ -53,8 +53,8 @@ All 6 PDF reports and 4 structured CSV/JSON datasets are permanently archived on
 - **Zenodo Open-Access Dataset & 6-PDF Suite (DOI `10.5281/zenodo.25140268`)**: https://zenodo.org/records/25140268 (https://doi.org/10.5281/zenodo.25140268)
 - **Hashnode Benchmark Summary**: https://slashtype.hashnode.dev/2026-2027-mac-text-expander-pricing-team-renewal-benchmark-16-apps-3-year-tco-free-pdfs-csvs
 
-## Official Slashtype 0.3.3 Releases & Localized Guides
+## Official Slashtype 0.3.4 Releases & Localized Guides
 
-- **Flagship Releases Repo & v0.3.3 Changelog:** [founden-bot/slashtype](https://github.com/founden-bot/slashtype) ([v0.3.3 Release](https://github.com/founden-bot/slashtype/releases/tag/v0.3.3))
+- **Flagship Releases Repo & v0.3.4 Changelog:** [founden-bot/slashtype](https://github.com/founden-bot/slashtype) ([v0.3.4 Release](https://github.com/founden-bot/slashtype/releases/tag/v0.3.4))
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Localized TextExpander Switcher Guides:** [English](https://slashtype.co/textexpander-alternative) | [Deutsch](https://slashtype.co/de/textexpander-alternative-mac) | [Français](https://slashtype.co/fr/alternative-textexpander-mac) | [Español](https://slashtype.co/es/alternativa-textexpander-mac) | [Nederlands](https://slashtype.co/nl/textexpander-alternatief-mac) | [日本語](https://slashtype.co/ja/textexpander-mac)
