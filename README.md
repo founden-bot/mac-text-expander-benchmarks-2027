@@ -58,3 +58,10 @@ All 6 PDF reports and 4 structured CSV/JSON datasets are permanently archived on
 - **Flagship Releases Repo & v0.3.4 Changelog:** [founden-bot/slashtype](https://github.com/founden-bot/slashtype) ([v0.3.4 Release](https://github.com/founden-bot/slashtype/releases/tag/v0.3.4))
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Localized TextExpander Switcher Guides:** [English](https://slashtype.co/textexpander-alternative) | [Deutsch](https://slashtype.co/de/textexpander-alternative-mac) | [Français](https://slashtype.co/fr/alternative-textexpander-mac) | [Español](https://slashtype.co/es/alternativa-textexpander-mac) | [Nederlands](https://slashtype.co/nl/textexpander-alternatief-mac) | [日本語](https://slashtype.co/ja/textexpander-mac)
+
+## Cross-Platform & B2B Team Integrations (Dec 2026)
+
+Your imported snippets sync across one flat-rate library (**20 snippets free offline**, **$39 once for life** on up to 5 computers, or **$240/year flat** for 25-computer teams):
+- **Desktop & Launchers:** [Mac](https://slashtype.co) | [Windows](https://slashtype.co/windows) | [Raycast](https://www.raycast.com/slashtype/slashtype) | [Alfred](https://github.com/founden-bot/alfred-slashtype)
+- **Browsers & Editors:** [Edge & Firefox](https://slashtype.co/browser-extension) | [VS Code, Cursor & Windsurf (.vsix)](https://github.com/founden-bot/slashtype-vscode)
+- **Helpdesk, Chat, CRM & Email:** [Zendesk](https://slashtype.co/zendesk) | [Crisp](https://slashtype.co/crisp) | [Intercom](https://slashtype.co/intercom) | [LiveChat](https://slashtype.co/livechat) | [Front](https://slashtype.co/front) | [Help Scout](https://slashtype.co/helpscout) | [Missive](https://slashtype.co/missive) | [Slack](https://slashtype.co/slack) | [Pipedrive](https://slashtype.co/pipedrive) | [Trello](https://slashtype.co/trello) | [Gmail](https://slashtype.co/gmail) | [Outlook](https://slashtype.co/outlook) | [Thunderbird](https://slashtype.co/thunderbird)
