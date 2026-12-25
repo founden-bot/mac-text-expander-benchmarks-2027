@@ -69,3 +69,18 @@ Your imported snippets sync across one flat-rate library (**20 snippets free off
 ## Slashtype Across Every Editor, Browser & Desktop
 
 One Slashtype library ($39 once for up to 5 computers, or $240/year flat for 25-computer teams) syncs across [macOS](https://slashtype.co), [Windows](https://slashtype.co/windows), [Edge & Firefox](https://slashtype.co/browser-extension), [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=slashtype.slashtype), [JetBrains IDEs](https://slashtype.co/jetbrains), [Sublime Text](https://slashtype.co/sublime), [Neovim](https://slashtype.co/neovim), [Emacs](https://slashtype.co/emacs), [Slack](https://slashtype.co/slack), [Zendesk](https://slashtype.co/zendesk), and [Intercom](https://slashtype.co/intercom).
+
+## Local-Only & Private-Practice Clinical Charting Benchmark (Mac, 2027)
+
+For private-practice therapists, psychologists, nurse practitioners, and telehealth clinicians charting inside browser EHRs (**SimplePractice, JaneApp, TherapyNotes, Practice Better, Elation**) who want local-only dot-phrases without cloud lock-in or per-clinician subscriptions (prices verified 25 Dec 2026):
+
+| App | Local-only (no account) | Tab-through `[blanks]` | Solo price | 10-clinician 3-yr cost |
+|---|---|---|---|---|
+| **[Slashtype](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-mac-text-expander-benchmarks-2027)** | Yes (20 free in `own.json`; unlimited local-only via Setapp) | Yes (Mac 0.3.20+, Win 1.3.0+, Ext 1.7.0+) | $0 local or $39 once (5 Macs) | $720 ($240/yr flat, 25 Macs) |
+| TextExpander | No (cloud account required) | Fill-in dialogs | $60/yr Pro | $3,600 ($120/clinician/yr) |
+| Typinator | Yes (local files) | Form popups | $59.99 once (2 Macs) | Per-license / upgrade |
+| Espanso | Yes (local YAML) | Form config | Free (open source) | $0 (manual YAML) |
+| macOS Text Replacements | iCloud-linked | No | Built in | Skips many web EHRs |
+
+- **Zero-PHI rule:** Slashtype is not a HIPAA Business Associate and does not sign BAAs. Store only blank structural shells (SOAP, DAP, BIRP, MSE, telehealth log, intake, after-visit summary) and enter all patient details directly inside your HIPAA-covered EHR.
+- **Interactive 20-template clinical pack & sandbox:** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-mac-text-expander-benchmarks-2027)
