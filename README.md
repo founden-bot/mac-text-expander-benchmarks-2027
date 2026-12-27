@@ -1,10 +1,14 @@
 # Text expander prices and platforms, read on each maker's own page
 
-21 text expanders for Mac and Windows: what each costs, how many computers one licence covers, and how snippets reach your other computers. Every price was read on the maker's own page on **27 December 2026**. The tool's name links to that page.
+21 text expanders for Mac, Windows, iPhone and Android: what each costs, how many computers one licence covers, and how snippets reach your other devices. Every price was read on the maker's own page on **27 December 2026**. The tool's name links to that page.
 
 **Who made this:** [Slashtype](https://slashtype.co/?utm_source=github&utm_medium=readme&utm_campaign=price-table), which is one of the tools in the table. Where another one fits better, the answers below say so. Found a mistake or a changed price? Open an issue and it is corrected.
 
 ## Short answers
+
+### Which text expander works on Mac, Windows, iPhone and Android?
+
+Three of the tools below run on all four with one set of snippets. Slashtype is the one you buy once: $39 for up to 5 computers, Mac and Windows mixed, and the iPhone, iPad and Android apps use the same library at no extra cost. LazyBoard costs $24 a year and TextExpander $60 a year. Typinator's yearly plan ($39.99) covers Mac, Windows, iPhone and iPad. On Apple devices alone, Snippety is $39.99 once. [How each app works on each device](https://slashtype.co/text-expander-mac-windows-iphone?utm_source=github&utm_medium=readme&utm_campaign=price-table).
 
 ### Which text expander is one payment for both Mac and Windows?
 
@@ -52,7 +56,7 @@ The same list with advice on which one to buy: [text expanders without a subscri
 | [aText](https://www.trankynam.com/atext/buy.html) | yes | separate licence | no | $29.99 once | 5 | own cloud folder |
 | [Snippety](https://snippety.app/pricing) | yes | no | iPhone, $39.99 plan | $29.99 once | 2 | iCloud |
 | [Keyboard Maestro](https://www.keyboardmaestro.com/main/) | yes | no | no | $36 once | not stated | not stated |
-| [Slashtype](https://slashtype.co/pricing) | yes | yes | separate apps | $39 once | 5 | built in |
+| [Slashtype](https://slashtype.co/pricing) | yes | yes | iPhone, Android | $39 once | 5 | built in |
 | [Alfred Powerpack](https://www.alfredapp.com/shop/) | yes | no | no | £40 once | one person | own cloud folder |
 | [Typinator](https://ergonis.com/en/typinator/pricing) | yes | yearly plan only | yearly plan only | $59.99 once | 2 | own cloud folder |
 | [PhraseExpander](https://www.phraseexpander.com/order/) | no | yes | no | $80 once | 1 | with Professional |
@@ -66,7 +70,7 @@ The same list with advice on which one to buy: [text expanders without a subscri
 - **[aText](https://www.trankynam.com/atext/buy.html)**: $29.99 once per system, or $4.99 a year. Formatted text and images. Its newest stated versions are from 2024.
 - **[Snippety](https://snippety.app/pricing)**: $29.99 once for Mac, $39.99 once for Mac, iPhone and iPad, or $2.99 a month. Scripts and conditional blocks. Free version.
 - **[Keyboard Maestro](https://www.keyboardmaestro.com/main/)**: $36 once. A full automation tool in which text expansion is one part.
-- **[Slashtype](https://slashtype.co/pricing)**: $39 once, or $24 a year, or $3 a month. Free for 20 snippets on one computer. Plain text only. Phone apps are sold separately.
+- **[Slashtype](https://slashtype.co/pricing)**: $39 once, or $24 a year, or $3 a month. Free for 20 snippets on one computer. Plain text only. The iPhone, iPad and Android apps use the same library at no extra cost.
 - **[Alfred Powerpack](https://www.alfredapp.com/shop/)**: £40 once (version 6), £70 once with lifetime upgrades. A launcher; snippets need the Powerpack.
 - **[Typinator](https://ergonis.com/en/typinator/pricing)**: $59.99 once, or $39.99 a year (Advanced), $79.99 a year (Business). The one-time and Advanced plans are for private use.
 - **[PhraseExpander](https://www.phraseexpander.com/order/)**: $80 once (Standard), $180 once per person (Professional). Made for clinical notes.
