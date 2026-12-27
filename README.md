@@ -1,6 +1,6 @@
 # Text expander prices and platforms, read on each maker's own page
 
-20 text expanders for Mac and Windows: what each costs, how many computers one licence covers, and how snippets reach your other computers. Every price was read on the maker's own page on **27 December 2026**. The tool's name links to that page.
+21 text expanders for Mac and Windows: what each costs, how many computers one licence covers, and how snippets reach your other computers. Every price was read on the maker's own page on **27 December 2026**. The tool's name links to that page.
 
 **Who made this:** [Slashtype](https://slashtype.co/?utm_source=github&utm_medium=readme&utm_campaign=price-table), which is one of the tools in the table. Where another one fits better, the answers below say so. Found a mistake or a changed price? Open an issue and it is corrected.
 
@@ -8,7 +8,7 @@
 
 ### Which text expander is one payment for both Mac and Windows?
 
-Slashtype: $39 once covers up to 5 computers, Mac and Windows mixed. aText and PhraseExpress also run on both and are paid once, but the Mac and the Windows licence are bought separately. Typinator's one-time plan is for a Mac alone; its Windows version comes with the yearly plans. Espanso is free on both.
+Slashtype: $39 once covers up to 5 computers, Mac and Windows mixed. PhraseVault: $29 once covers all the computers of one person; you pick a phrase in a search window instead of typing a keyword, and sync goes through a folder of your own. aText and PhraseExpress also run on both and are paid once, but the Mac and the Windows licence are bought separately. Typinator's one-time plan is for a Mac alone; its Windows version comes with the yearly plans. Espanso is free on both.
 
 ### Which text expander syncs snippets across several Macs for a one-time price?
 
@@ -17,6 +17,18 @@ Slashtype ($39, up to 5 computers, sync built in, no iCloud needed), Snippety ($
 ### What is the best TextExpander alternative without a subscription?
 
 It depends on where you type. On one Mac: TypeFire (free), or TypeSnap or TypeIt4Me for under $20 once. On several Macs, or Mac and Windows together: Slashtype, $39 once. For formatted text and images: aText, $29.99 once. For Linux, or if text files suit you: Espanso, free. For Windows alone with macros: FastKeys, $29 once.
+
+### What is the best Magical alternative for a Mac?
+
+Magical is a Chrome extension, so its shortcuts stop at Mail, Slack's app, Messages and Terminal, and its maker's website now sells AI agents for healthcare and shows no price for it (read 27 December 2026). If you only type in the browser: Text Blaze, free with limits or $35.88 a year. In every app without a subscription: TypeFire (free), TypeSnap ($17.99 once) on one recent Mac, or Slashtype ($39 once) on up to 5 computers, Mac and Windows mixed.
+
+### What is the best PhraseExpress alternative, free or paid once?
+
+PhraseExpress is itself paid once: $99.95 per person for work use, one licence for either Windows or Mac. For less on both systems: Slashtype, $39 once for up to 5 computers, or aText, $29.99 once per system. Free at work too: Espanso on every system, TypeFire on a Mac, Beeftext on Windows. For macros on Windows: FastKeys, $29 once. PhraseExpress stays the better choice for forms, Word documents and a shared SQL library.
+
+### How do I move my snippets to another app without making an account?
+
+Most text expanders export a CSV or a file of their own, and few read each other's. aText, Typinator and Slashtype read a CSV. Slashtype for Mac also finds the snippets of Espanso, Alfred and the Mac's own text replacements on that Mac by itself, and reads the files TextExpander, Raycast and aText export; it does this on the Mac, without an account, and keeps 20 snippets free.
 
 ### What does a team of 10 pay in a year?
 
@@ -28,12 +40,15 @@ When you need formatted text, pictures, menus or scripts inside a snippet, permi
 
 ## Paid once, no subscription (cheapest first)
 
+The same list with advice on which one to buy: [text expanders without a subscription](https://slashtype.co/text-expander-without-subscription?utm_source=github&utm_medium=readme&utm_campaign=price-table).
+
 | Tool | Mac | Windows | Phone | Price | Computers | Sync |
 | --- | --- | --- | --- | --- | --- | --- |
 | [TypeSnap](https://www.typesnap.app/) | macOS 26+ | no | no | $17.99 once | not stated | iCloud |
 | [Rocket Typist](https://witt-software.com/en/rockettypist/) | yes | no | separate (iPhone) | $19.95 once | not stated | iCloud |
 | [TypeIt4Me](https://apps.apple.com/us/app/typeit4me-7/id6474688391) | yes | no | no | $19.99 once | not stated | not stated |
 | [FastKeys](https://www.fastkeysautomation.com/order.html) | no | yes | no | $29 once | 3 | not stated |
+| [PhraseVault](https://phrasevault.app/pricing) | yes | yes | no | $29 once | all your own | own folder |
 | [aText](https://www.trankynam.com/atext/buy.html) | yes | separate licence | no | $29.99 once | 5 | own cloud folder |
 | [Snippety](https://snippety.app/pricing) | yes | no | iPhone, $39.99 plan | $29.99 once | 2 | iCloud |
 | [Keyboard Maestro](https://www.keyboardmaestro.com/main/) | yes | no | no | $36 once | not stated | not stated |
@@ -41,12 +56,13 @@ When you need formatted text, pictures, menus or scripts inside a snippet, permi
 | [Alfred Powerpack](https://www.alfredapp.com/shop/) | yes | no | no | £40 once | one person | own cloud folder |
 | [Typinator](https://ergonis.com/en/typinator/pricing) | yes | yearly plan only | yearly plan only | $59.99 once | 2 | own cloud folder |
 | [PhraseExpander](https://www.phraseexpander.com/order/) | no | yes | no | $80 once | 1 | with Professional |
-| [PhraseExpress](https://www.phraseexpress.com/shop/) | separate licence | yes | separate (iPhone) | see maker | 3 | own folder or server |
+| [PhraseExpress](https://www.phraseexpress.com/shop/) | either Mac or Windows | either Mac or Windows | separate (iPhone) | $99.95 once | 3 | own folder or server |
 
 - **[TypeSnap](https://www.typesnap.app/)**: $17.99 once. No account. 7-day trial.
 - **[Rocket Typist](https://witt-software.com/en/rockettypist/)**: $19.95 once for Mac. Free version. Also part of Setapp.
 - **[TypeIt4Me](https://apps.apple.com/us/app/typeit4me-7/id6474688391)**: $19.99 once (US Mac App Store). The oldest Mac text expander, rewritten in version 7.
 - **[FastKeys](https://www.fastkeysautomation.com/order.html)**: $29 once (Personal), $39 once (Professional). Macros and auto-complete as well.
+- **[PhraseVault](https://phrasevault.app/pricing)**: $29 once for one person, tax included. No typed keywords: a shortcut opens a search window and you pick the phrase. 14-day trial.
 - **[aText](https://www.trankynam.com/atext/buy.html)**: $29.99 once per system, or $4.99 a year. Formatted text and images. Its newest stated versions are from 2024.
 - **[Snippety](https://snippety.app/pricing)**: $29.99 once for Mac, $39.99 once for Mac, iPhone and iPad, or $2.99 a month. Scripts and conditional blocks. Free version.
 - **[Keyboard Maestro](https://www.keyboardmaestro.com/main/)**: $36 once. A full automation tool in which text expansion is one part.
@@ -54,7 +70,7 @@ When you need formatted text, pictures, menus or scripts inside a snippet, permi
 - **[Alfred Powerpack](https://www.alfredapp.com/shop/)**: £40 once (version 6), £70 once with lifetime upgrades. A launcher; snippets need the Powerpack.
 - **[Typinator](https://ergonis.com/en/typinator/pricing)**: $59.99 once, or $39.99 a year (Advanced), $79.99 a year (Business). The one-time and Advanced plans are for private use.
 - **[PhraseExpander](https://www.phraseexpander.com/order/)**: $80 once (Standard), $180 once per person (Professional). Made for clinical notes.
-- **[PhraseExpress](https://www.phraseexpress.com/shop/)**: Not shown on the pages we read. Free for private use. Macros, forms and document tools.
+- **[PhraseExpress](https://www.phraseexpress.com/shop/)**: $99.95 once per person for work use (Standard edition, read at its checkout on 23 December 2026). Free for private use. Macros, forms and document tools.
 
 ## Free
 
@@ -84,7 +100,7 @@ When you need formatted text, pictures, menus or scripts inside a snippet, permi
 - **[Text Blaze](https://blaze.today/plans/)**: $2.99 a month billed yearly (Pro), $6.99 a month per person billed yearly (Business). Free plan with limited snippets. Forms and rules.
 - **[LazyBoard](https://lazyboard.app/pricing/)**: $24 a year, or $3 a month; teams $36 a year per person from 3 people. Free for 10 snippets on one device.
 
-"Not stated" means the page we read does not say it, not that the tool lacks it. Prices are before tax. Not in the table: AutoHotkey (free, Windows), Breevy and typedesk, because their pages could not be read in full on 27 December 2026.
+"Not stated" means the page we read does not say it, not that the tool lacks it. Prices are before tax. Not in the table: Magical (a Chrome extension whose maker shows no price for it), and AutoHotkey (free, Windows), Breevy and typedesk, because their pages could not be read in full on 27 December 2026.
 
 ## The same table as data
 

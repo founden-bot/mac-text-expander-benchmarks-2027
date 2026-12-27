@@ -15,6 +15,16 @@
    "note": "Free for 20 snippets on one computer. Plain text only. Phone apps are sold separately."
   },
   {
+   "tool": "PhraseVault",
+   "source": "https://phrasevault.app/pricing",
+   "platforms": "Mac, Windows (one licence for both)",
+   "how_you_pay": "One-time",
+   "price": "$29 once for one person, tax included",
+   "computers": "All of one person's",
+   "sync": "Your own cloud or network folder",
+   "note": "No typed keywords: a shortcut opens a search window and you pick the phrase. 14-day trial."
+  },
+  {
    "tool": "aText",
    "source": "https://www.trankynam.com/atext/buy.html",
    "platforms": "Mac and Windows, bought separately",
@@ -27,9 +37,9 @@
   {
    "tool": "PhraseExpress",
    "source": "https://www.phraseexpress.com/shop/",
-   "platforms": "Windows, Mac, iPhone and iPad, each bought separately",
+   "platforms": "Windows or Mac (one licence for either), iPhone and iPad separately",
    "how_you_pay": "One-time, with 12 months of new versions",
-   "price": "Not shown on the pages we read",
+   "price": "$99.95 once per person for work use (Standard edition; read at its checkout on 23 December 2026)",
    "computers": "Up to 3, one person",
    "sync": "Your own cloud folder, a network drive or SQL Server",
    "note": "Free for private use. Macros, forms and document tools."
