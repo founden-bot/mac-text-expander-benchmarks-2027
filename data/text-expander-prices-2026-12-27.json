@@ -1,0 +1,208 @@
+{
+ "title": "Text expander prices and platforms",
+ "checked": "2026-12-27",
+ "publisher": "Slashtype (slashtype.co), which makes one of the tools listed",
+ "license": "CC BY 4.0",
+ "tools": [
+  {
+   "tool": "Slashtype",
+   "source": "https://slashtype.co/pricing",
+   "platforms": "Mac, Windows (one licence for both)",
+   "how_you_pay": "One-time, or yearly, or monthly",
+   "price": "$39 once, or $24 a year, or $3 a month",
+   "computers": "Up to 5, Mac and Windows mixed",
+   "sync": "Built in, through its own cloud account",
+   "note": "Free for 20 snippets on one computer. Plain text only. Phone apps are sold separately."
+  },
+  {
+   "tool": "aText",
+   "source": "https://www.trankynam.com/atext/buy.html",
+   "platforms": "Mac and Windows, bought separately",
+   "how_you_pay": "One-time, or yearly",
+   "price": "$29.99 once per system, or $4.99 a year",
+   "computers": "5 (lifetime licence), 3 (yearly)",
+   "sync": "Your own OneDrive, Dropbox, Google Drive or iCloud Drive folder",
+   "note": "Formatted text and images. Its newest stated versions are from 2024."
+  },
+  {
+   "tool": "PhraseExpress",
+   "source": "https://www.phraseexpress.com/shop/",
+   "platforms": "Windows, Mac, iPhone and iPad, each bought separately",
+   "how_you_pay": "One-time, with 12 months of new versions",
+   "price": "Not shown on the pages we read",
+   "computers": "Up to 3, one person",
+   "sync": "Your own cloud folder, a network drive or SQL Server",
+   "note": "Free for private use. Macros, forms and document tools."
+  },
+  {
+   "tool": "Typinator",
+   "source": "https://ergonis.com/en/typinator/pricing",
+   "platforms": "Mac (one-time plan); Mac, Windows and iPhone (subscription)",
+   "how_you_pay": "One-time for Mac only, or yearly",
+   "price": "$59.99 once, or $39.99 a year (Advanced), $79.99 a year (Business)",
+   "computers": "2 Macs (one-time), 3 devices (Advanced)",
+   "sync": "Your own iCloud, Dropbox, OneDrive or company server",
+   "note": "The one-time and Advanced plans are for private use."
+  },
+  {
+   "tool": "Snippety",
+   "source": "https://snippety.app/pricing",
+   "platforms": "Mac, iPhone and iPad",
+   "how_you_pay": "One-time, or monthly",
+   "price": "$29.99 once for Mac, $39.99 once for Mac, iPhone and iPad, or $2.99 a month",
+   "computers": "2 Macs (direct), every device on your Apple ID (App Store)",
+   "sync": "iCloud",
+   "note": "Scripts and conditional blocks. Free version."
+  },
+  {
+   "tool": "Rocket Typist",
+   "source": "https://witt-software.com/en/rockettypist/",
+   "platforms": "Mac, iPhone and iPad, bought separately",
+   "how_you_pay": "One-time",
+   "price": "$19.95 once for Mac",
+   "computers": "Not stated on the page we read",
+   "sync": "iCloud",
+   "note": "Free version. Also part of Setapp."
+  },
+  {
+   "tool": "TypeIt4Me",
+   "source": "https://apps.apple.com/us/app/typeit4me-7/id6474688391",
+   "platforms": "Mac",
+   "how_you_pay": "One-time",
+   "price": "$19.99 once (US Mac App Store)",
+   "computers": "Not stated on the pages we read",
+   "sync": "Not stated on the pages we read",
+   "note": "The oldest Mac text expander, rewritten in version 7."
+  },
+  {
+   "tool": "TypeSnap",
+   "source": "https://www.typesnap.app/",
+   "platforms": "Mac (macOS 26 or newer)",
+   "how_you_pay": "One-time",
+   "price": "$17.99 once",
+   "computers": "Not stated on the page we read",
+   "sync": "iCloud, off until you turn it on",
+   "note": "No account. 7-day trial."
+  },
+  {
+   "tool": "TypeFire",
+   "source": "https://typefire.app/pricing",
+   "platforms": "Mac, Chrome",
+   "how_you_pay": "Free, or one-time for Pro",
+   "price": "Free, or $15 once for Pro",
+   "computers": "Up to 3 Macs and 3 browsers (Pro)",
+   "sync": "iCloud",
+   "note": "The text expander is free without a snippet limit; Pro adds clipboard and prompt features."
+  },
+  {
+   "tool": "Keyboard Maestro",
+   "source": "https://www.keyboardmaestro.com/main/",
+   "platforms": "Mac",
+   "how_you_pay": "One-time per major version",
+   "price": "$36 once",
+   "computers": "Not stated on the page we read",
+   "sync": "Not stated on the page we read",
+   "note": "A full automation tool in which text expansion is one part."
+  },
+  {
+   "tool": "Alfred Powerpack",
+   "source": "https://www.alfredapp.com/shop/",
+   "platforms": "Mac",
+   "how_you_pay": "One-time",
+   "price": "£40 once (version 6), £70 once with lifetime upgrades",
+   "computers": "Single user",
+   "sync": "Your own Dropbox, Google Drive, iCloud Drive or OneDrive folder",
+   "note": "A launcher; snippets need the Powerpack."
+  },
+  {
+   "tool": "FastKeys",
+   "source": "https://www.fastkeysautomation.com/order.html",
+   "platforms": "Windows",
+   "how_you_pay": "One-time",
+   "price": "$29 once (Personal), $39 once (Professional)",
+   "computers": "3 (Personal), 1 (Professional)",
+   "sync": "Settings can be shared in a team (Professional)",
+   "note": "Macros and auto-complete as well."
+  },
+  {
+   "tool": "PhraseExpander",
+   "source": "https://www.phraseexpander.com/order/",
+   "platforms": "Windows",
+   "how_you_pay": "One-time",
+   "price": "$80 once (Standard), $180 once per person (Professional)",
+   "computers": "1, more with an add-on",
+   "sync": "Shared phrase files (Professional)",
+   "note": "Made for clinical notes."
+  },
+  {
+   "tool": "Espanso",
+   "source": "https://espanso.org/",
+   "platforms": "Mac, Windows, Linux",
+   "how_you_pay": "Free, open source (GPL-3)",
+   "price": "Free",
+   "computers": "No limit",
+   "sync": "None built in",
+   "note": "Set up in text files. The only one here for Linux."
+  },
+  {
+   "tool": "Beeftext",
+   "source": "https://beeftext.org/",
+   "platforms": "Windows",
+   "how_you_pay": "Free, open source (MIT)",
+   "price": "Free",
+   "computers": "No limit",
+   "sync": "None built in",
+   "note": "In maintenance mode: fixes only, no new features."
+  },
+  {
+   "tool": "macOS Text Replacements",
+   "source": "https://support.apple.com/guide/mac-help/mh35735/mac",
+   "platforms": "Mac, iPhone and iPad",
+   "how_you_pay": "Free, built in",
+   "price": "Free",
+   "computers": "Every device on your Apple ID",
+   "sync": "iCloud",
+   "note": "Does not work in every app. No fill-in fields."
+  },
+  {
+   "tool": "Raycast",
+   "source": "https://www.raycast.com/pricing",
+   "platforms": "Mac, Windows, iPhone",
+   "how_you_pay": "Free, or subscription",
+   "price": "Snippets free; sync needs Pro, $96 a year or $10 a month",
+   "computers": "No limit stated",
+   "sync": "Raycast Cloud Sync, Pro only",
+   "note": "A launcher with snippets in it."
+  },
+  {
+   "tool": "TextExpander",
+   "source": "https://textexpander.com/pricing",
+   "platforms": "Mac, Windows, iPhone, iPad, Android, Chrome",
+   "how_you_pay": "Subscription per person",
+   "price": "$60 a year (Pro), $120 a year per person (Business)",
+   "computers": "All your devices",
+   "sync": "Built in, through its own cloud account",
+   "note": "Free plan with 5 active snippets. Formatted text, menus, scripts, team controls."
+  },
+  {
+   "tool": "Text Blaze",
+   "source": "https://blaze.today/plans/",
+   "platforms": "Chrome, Mac, Windows",
+   "how_you_pay": "Subscription",
+   "price": "$2.99 a month billed yearly (Pro), $6.99 a month per person billed yearly (Business)",
+   "computers": "Your account",
+   "sync": "Built in, through its own cloud account",
+   "note": "Free plan with limited snippets. Forms and rules."
+  },
+  {
+   "tool": "LazyBoard",
+   "source": "https://lazyboard.app/pricing/",
+   "platforms": "Mac, Windows, Chrome, iPhone, Android",
+   "how_you_pay": "Subscription",
+   "price": "$24 a year, or $3 a month; teams $36 a year per person from 3 people",
+   "computers": "Your account",
+   "sync": "Built in, through its own cloud account",
+   "note": "Free for 10 snippets on one device."
+  }
+ ]
+}
