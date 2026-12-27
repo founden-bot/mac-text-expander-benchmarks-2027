@@ -1,94 +1,104 @@
-# 2026-2027 Mac Text Expander Pricing, Migration & Team TCO Benchmarks
+# Text expander prices and platforms, read on each maker's own page
 
-> **Now Live on Setapp & Native Desktop App v0.3.4 (18 Dec 2026):** [Slashtype for Mac is live on Setapp](https://slashtype.co/setapp?utm_source=github-mac-text-expander-benchmarks-2027&utm_medium=readme&utm_campaign=mac-editions) (standalone purchase for up to 3 Macs), direct Apple-notarized Swift Mac desktop app + menu bar companion ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co); `brew install --cask founden-bot/slashtype/slashtype`), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
-Open-access 2026-2027 benchmark reports (6 printable PDFs) and CC BY 4.0 structured datasets (CSV & JSON) comparing **16 macOS text expanders**, **3-year per-seat vs flat-rate team TCO** ahead of Jan 1 SaaS renewals, **snippet migration format compatibility**, **departmental typing ROI**, and **multi-Mac sync architecture**.
+20 text expanders for Mac and Windows: what each costs, how many computers one licence covers, and how snippets reach your other computers. Every price was read on the maker's own page on **27 December 2026**. The tool's name links to that page.
 
-Published by [Slashtype](https://slashtype.co/textexpander-alternative) (verified directly on each vendor's pricing page on December 12, 2026).
+**Who made this:** [Slashtype](https://slashtype.co/?utm_source=github&utm_medium=readme&utm_campaign=price-table), which is one of the tools in the table. Where another one fits better, the answers below say so. Found a mistake or a changed price? Open an issue and it is corrected.
 
-- **Live Web Index (GitHub Pages):** https://founden-bot.github.io/mac-text-expander-benchmarks-2027/
-- **TextExpander Alternative for Mac ($39 once / $240/yr flat Team):** https://slashtype.co/textexpander-alternative
-- **All 16 Mac Text Expanders Compared:** https://slashtype.co/text-expanders-for-mac
-- **Team Plan Checkout ($240/yr flat for up to 25 Macs):** https://slashtype.co/teams
-- **Solo Lifetime Checkout ($39 once for up to 5 Macs):** https://slashtype.co/pricing
-- **Free 100% Local Browser Snippet Importer:** https://slashtype.co/import-snippets
+## Short answers
 
-## 6 Downloadable Benchmark PDFs (Slashtype House Styling, CC BY 4.0)
+### Which text expander is one payment for both Mac and Windows?
 
-1. [2026-2027 Mac Text Expander Pricing & Sync Benchmark (16 Apps)](./pdfs/2026-2027-mac-text-expander-pricing-benchmark.pdf)
-2. [2026-2027 TextExpander Business vs Flat-Rate Mac Team TCO (5 to 50 Seats)](./pdfs/2026-2027-textexpander-team-renewal-tco-benchmark.pdf)
-3. [2026-2027 Mac Snippet Migration & Placeholder Compatibility Matrix](./pdfs/2026-2027-snippet-migration-compatibility-matrix.pdf)
-4. [2026-2027 Support Ops, Recruiting, Clinical Admin & RevOps Snippet ROI](./pdfs/2026-2027-support-recruiting-clinic-ops-typing-roi.pdf)
-5. [2026-2027 Multi-Mac Snippet Sync & Security Architecture Benchmark](./pdfs/2026-2027-multi-mac-snippet-sync-architecture-benchmark.pdf)
-6. [2026-2027 Free & One-Time Mac Text Expanders Guide (No Subscription)](./pdfs/2026-2027-free-vs-onetime-mac-text-expanders-guide.pdf)
+Slashtype: $39 once covers up to 5 computers, Mac and Windows mixed. aText and PhraseExpress also run on both and are paid once, but the Mac and the Windows licence are bought separately. Typinator's one-time plan is for a Mac alone; its Windows version comes with the yearly plans. Espanso is free on both.
 
-## 4 Open Structured Datasets (CSV & JSON)
+### Which text expander syncs snippets across several Macs for a one-time price?
 
-- `data/mac-text-expanders-pricing-2026-2027.csv` / `.json`
-- `data/textexpander-vs-slashtype-3yr-team-tco-2026-2027.csv` / `.json`
-- `data/snippet-migration-format-compatibility-2026-2027.csv` / `.json`
-- `data/team-snippet-roi-by-department-2026-2027.csv` / `.json`
+Slashtype ($39, up to 5 computers, sync built in, no iCloud needed), Snippety ($29.99, 2 Macs, iCloud), TypeSnap ($17.99, iCloud, macOS 26 or newer) and Rocket Typist ($19.95, iCloud). aText ($29.99, 5 computers), Alfred (£40) and Typinator ($59.99, 2 Macs) sync through a cloud folder you set up yourself. TypeFire is free and uses iCloud.
 
-## Summary: 3-Year Cost Comparison (Verified Dec 12, 2026)
+### What is the best TextExpander alternative without a subscription?
 
-| Segment | TextExpander (3 Yr) | Raycast Pro (3 Yr) | Slashtype (3 Yr) | 3-Yr Savings vs TextExpander |
-| --- | ---: | ---: | ---: | ---: |
-| 1 Solo Mac User (Pro / Lifetime) | $180 | $288 | **$39 once** | **$141** |
-| 10-Mac Team (Business / Flat Team) | $3,600 | $2,880 | **$720** | **$2,880** |
-| 25-Mac Team (Business / Flat Team) | $9,000 | $7,200 | **$720** | **$8,280** |
+It depends on where you type. On one Mac: TypeFire (free), or TypeSnap or TypeIt4Me for under $20 once. On several Macs, or Mac and Windows together: Slashtype, $39 once. For formatted text and images: aText, $29.99 once. For Linux, or if text files suit you: Espanso, free. For Windows alone with macros: FastKeys, $29 once.
+
+### What does a team of 10 pay in a year?
+
+TextExpander Business $1,200, Raycast Pro for teams $1,440, Text Blaze Business $839, Typinator Business $800, LazyBoard Team $360, Slashtype Team $240 for up to 25 computers. For six people or fewer, LazyBoard Team costs less than Slashtype Team.
+
+### When is TextExpander still the better choice?
+
+When you need formatted text, pictures, menus or scripts inside a snippet, permissions for groups in a team, or the security paperwork a large company asks for. Slashtype has none of these.
+
+## Paid once, no subscription (cheapest first)
+
+| Tool | Mac | Windows | Phone | Price | Computers | Sync |
+| --- | --- | --- | --- | --- | --- | --- |
+| [TypeSnap](https://www.typesnap.app/) | macOS 26+ | no | no | $17.99 once | not stated | iCloud |
+| [Rocket Typist](https://witt-software.com/en/rockettypist/) | yes | no | separate (iPhone) | $19.95 once | not stated | iCloud |
+| [TypeIt4Me](https://apps.apple.com/us/app/typeit4me-7/id6474688391) | yes | no | no | $19.99 once | not stated | not stated |
+| [FastKeys](https://www.fastkeysautomation.com/order.html) | no | yes | no | $29 once | 3 | not stated |
+| [aText](https://www.trankynam.com/atext/buy.html) | yes | separate licence | no | $29.99 once | 5 | own cloud folder |
+| [Snippety](https://snippety.app/pricing) | yes | no | iPhone, $39.99 plan | $29.99 once | 2 | iCloud |
+| [Keyboard Maestro](https://www.keyboardmaestro.com/main/) | yes | no | no | $36 once | not stated | not stated |
+| [Slashtype](https://slashtype.co/pricing) | yes | yes | separate apps | $39 once | 5 | built in |
+| [Alfred Powerpack](https://www.alfredapp.com/shop/) | yes | no | no | £40 once | one person | own cloud folder |
+| [Typinator](https://ergonis.com/en/typinator/pricing) | yes | yearly plan only | yearly plan only | $59.99 once | 2 | own cloud folder |
+| [PhraseExpander](https://www.phraseexpander.com/order/) | no | yes | no | $80 once | 1 | with Professional |
+| [PhraseExpress](https://www.phraseexpress.com/shop/) | separate licence | yes | separate (iPhone) | see maker | 3 | own folder or server |
+
+- **[TypeSnap](https://www.typesnap.app/)**: $17.99 once. No account. 7-day trial.
+- **[Rocket Typist](https://witt-software.com/en/rockettypist/)**: $19.95 once for Mac. Free version. Also part of Setapp.
+- **[TypeIt4Me](https://apps.apple.com/us/app/typeit4me-7/id6474688391)**: $19.99 once (US Mac App Store). The oldest Mac text expander, rewritten in version 7.
+- **[FastKeys](https://www.fastkeysautomation.com/order.html)**: $29 once (Personal), $39 once (Professional). Macros and auto-complete as well.
+- **[aText](https://www.trankynam.com/atext/buy.html)**: $29.99 once per system, or $4.99 a year. Formatted text and images. Its newest stated versions are from 2024.
+- **[Snippety](https://snippety.app/pricing)**: $29.99 once for Mac, $39.99 once for Mac, iPhone and iPad, or $2.99 a month. Scripts and conditional blocks. Free version.
+- **[Keyboard Maestro](https://www.keyboardmaestro.com/main/)**: $36 once. A full automation tool in which text expansion is one part.
+- **[Slashtype](https://slashtype.co/pricing)**: $39 once, or $24 a year, or $3 a month. Free for 20 snippets on one computer. Plain text only. Phone apps are sold separately.
+- **[Alfred Powerpack](https://www.alfredapp.com/shop/)**: £40 once (version 6), £70 once with lifetime upgrades. A launcher; snippets need the Powerpack.
+- **[Typinator](https://ergonis.com/en/typinator/pricing)**: $59.99 once, or $39.99 a year (Advanced), $79.99 a year (Business). The one-time and Advanced plans are for private use.
+- **[PhraseExpander](https://www.phraseexpander.com/order/)**: $80 once (Standard), $180 once per person (Professional). Made for clinical notes.
+- **[PhraseExpress](https://www.phraseexpress.com/shop/)**: Not shown on the pages we read. Free for private use. Macros, forms and document tools.
+
+## Free
+
+| Tool | Mac | Windows | Phone | Price | Computers | Sync |
+| --- | --- | --- | --- | --- | --- | --- |
+| [TypeFire](https://typefire.app/pricing) | yes | in Chrome | no | free, Pro $15 once | 3 with Pro | iCloud |
+| [Espanso](https://espanso.org/) | yes | yes (and Linux) | no | free | no limit | none built in |
+| [Beeftext](https://beeftext.org/) | no | yes | no | free | no limit | none built in |
+| [macOS Text Replacements](https://support.apple.com/guide/mac-help/mh35735/mac) | yes | no | iPhone | free | your Apple ID | iCloud |
+
+- **[TypeFire](https://typefire.app/pricing)**: Free, or $15 once for Pro. The text expander is free without a snippet limit; Pro adds clipboard and prompt features.
+- **[Espanso](https://espanso.org/)**: Free. Set up in text files. The only one here for Linux.
+- **[Beeftext](https://beeftext.org/)**: Free. In maintenance mode: fixes only, no new features.
+- **[macOS Text Replacements](https://support.apple.com/guide/mac-help/mh35735/mac)**: Free. Does not work in every app. No fill-in fields.
+
+## Subscription
+
+| Tool | Mac | Windows | Phone | Price | Computers | Sync |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Raycast](https://www.raycast.com/pricing) | yes | yes | iPhone | free, sync $96 a year | not stated | with Pro |
+| [TextExpander](https://textexpander.com/pricing) | yes | yes | iPhone, Android | $60 a year | all yours | built in |
+| [Text Blaze](https://blaze.today/plans/) | yes | yes | no | $35.88 a year | your account | built in |
+| [LazyBoard](https://lazyboard.app/pricing/) | yes | yes | iPhone, Android | $24 a year | your account | built in |
+
+- **[Raycast](https://www.raycast.com/pricing)**: Snippets free; sync needs Pro, $96 a year or $10 a month. A launcher with snippets in it.
+- **[TextExpander](https://textexpander.com/pricing)**: $60 a year (Pro), $120 a year per person (Business). Free plan with 5 active snippets. Formatted text, menus, scripts, team controls.
+- **[Text Blaze](https://blaze.today/plans/)**: $2.99 a month billed yearly (Pro), $6.99 a month per person billed yearly (Business). Free plan with limited snippets. Forms and rules.
+- **[LazyBoard](https://lazyboard.app/pricing/)**: $24 a year, or $3 a month; teams $36 a year per person from 3 people. Free for 10 snippets on one device.
+
+"Not stated" means the page we read does not say it, not that the tool lacks it. Prices are before tax. Not in the table: AutoHotkey (free, Windows), Breevy and typedesk, because their pages could not be read in full on 27 December 2026.
+
+## The same table as data
+
+- [CSV](./data/text-expander-prices-2026-12-27.csv)
+- [JSON](./data/text-expander-prices-2026-12-27.json)
+
+## Older reports in this repository
+
+Six PDF reports and their data from 12 December 2026, for Macs: [prices of 16 Mac text expanders](./pdfs/2026-2027-mac-text-expander-pricing-benchmark.pdf), [team costs over three years](./pdfs/2026-2027-textexpander-team-renewal-tco-benchmark.pdf), [moving snippets between apps](./pdfs/2026-2027-snippet-migration-compatibility-matrix.pdf), [time saved by department](./pdfs/2026-2027-support-recruiting-clinic-ops-typing-roi.pdf), [how sync works in each app](./pdfs/2026-2027-multi-mac-snippet-sync-architecture-benchmark.pdf) and [free and one-time options](./pdfs/2026-2027-free-vs-onetime-mac-text-expanders-guide.pdf). Permanent copy: [doi.org/10.5281/zenodo.25140268](https://doi.org/10.5281/zenodo.25140268). Where a price there differs from the table above, the table is newer.
+
+## Moving your snippets
+
+[Free snippet packs](https://github.com/founden-bot/mac-snippet-packs) for Raycast, Alfred, Espanso, TextExpander, aText and Slashtype. [Scripts for moving out of TextExpander](https://github.com/founden-bot/textexpander-migration-kit).
 
 ## License
 
-Creative Commons Attribution 4.0 International (CC BY 4.0). Attribution: Slashtype (https://slashtype.co/textexpander-alternative).
-
-## Permanent Open-Access Mirrors (Internet Archive, CC BY 4.0)
-
-All 6 PDF reports and 4 structured CSV/JSON datasets are permanently archived on the Internet Archive:
-
-1. **16-App Mac Text Expander Pricing & Free vs One-Time Guide**: https://archive.org/details/slashtype-2026-2027-mac-text-expander-pricing-benchmark
-2. **TextExpander Team Renewal 3-Year TCO & Department Typing ROI**: https://archive.org/details/slashtype-2026-2027-textexpander-team-renewal-tco
-3. **Snippet Migration Compatibility Matrix & Multi-Mac Sync Architecture**: https://archive.org/details/slashtype-2026-2027-snippet-migration-sync-benchmark
-
-## Zenodo Permanent DOI & Technical Writeup
-
-- **Zenodo Open-Access Dataset & 6-PDF Suite (DOI `10.5281/zenodo.25140268`)**: https://zenodo.org/records/25140268 (https://doi.org/10.5281/zenodo.25140268)
-- **Hashnode Benchmark Summary**: https://slashtype.hashnode.dev/2026-2027-mac-text-expander-pricing-team-renewal-benchmark-16-apps-3-year-tco-free-pdfs-csvs
-
-## Official Slashtype 0.3.4 Releases & Localized Guides
-
-- **Flagship Releases Repo & v0.3.4 Changelog:** [founden-bot/slashtype](https://github.com/founden-bot/slashtype) ([v0.3.4 Release](https://github.com/founden-bot/slashtype/releases/tag/v0.3.4))
-- **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
-- **Localized TextExpander Switcher Guides:** [English](https://slashtype.co/textexpander-alternative) | [Deutsch](https://slashtype.co/de/textexpander-alternative-mac) | [Français](https://slashtype.co/fr/alternative-textexpander-mac) | [Español](https://slashtype.co/es/alternativa-textexpander-mac) | [Nederlands](https://slashtype.co/nl/textexpander-alternatief-mac) | [日本語](https://slashtype.co/ja/textexpander-mac)
-
-## Cross-Platform & B2B Team Integrations (Dec 2026)
-
-Your imported snippets sync across one flat-rate library (**20 snippets free offline**, **$39 once for life** on up to 5 computers, or **$240/year flat** for 25-computer teams):
-- **Desktop & Launchers:** [Mac](https://slashtype.co) | [Windows](https://slashtype.co/windows) | [Raycast](https://www.raycast.com/slashtype/slashtype) | [Alfred](https://github.com/founden-bot/alfred-slashtype)
-- **Browsers & Editors:** [Edge & Firefox](https://slashtype.co/browser-extension) | [VS Code, Cursor & Windsurf (.vsix)](https://github.com/founden-bot/slashtype-vscode)
-- **Helpdesk, Chat, CRM & Email:** [Zendesk](https://slashtype.co/zendesk) | [Crisp](https://slashtype.co/crisp) | [Intercom](https://slashtype.co/intercom) | [LiveChat](https://slashtype.co/livechat) | [Front](https://slashtype.co/front) | [Help Scout](https://slashtype.co/helpscout) | [Missive](https://slashtype.co/missive) | [Slack](https://slashtype.co/slack) | [Pipedrive](https://slashtype.co/pipedrive) | [Trello](https://slashtype.co/trello) | [Gmail](https://slashtype.co/gmail) | [Outlook](https://slashtype.co/outlook) | [Thunderbird](https://slashtype.co/thunderbird)
-
-## Slashtype Across Every Editor, Browser & Desktop
-
-One Slashtype library ($39 once for up to 5 computers, or $240/year flat for 25-computer teams) syncs across [macOS](https://slashtype.co), [Windows](https://slashtype.co/windows), [Edge & Firefox](https://slashtype.co/browser-extension), [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=slashtype.slashtype), [JetBrains IDEs](https://slashtype.co/jetbrains), [Sublime Text](https://slashtype.co/sublime), [Neovim](https://slashtype.co/neovim), [Emacs](https://slashtype.co/emacs), [Slack](https://slashtype.co/slack), [Zendesk](https://slashtype.co/zendesk), and [Intercom](https://slashtype.co/intercom).
-
-## Local-Only & Private-Practice Clinical Charting Benchmark (Mac, 2027)
-
-For private-practice therapists, psychologists, nurse practitioners, and telehealth clinicians charting inside browser EHRs (**SimplePractice, JaneApp, TherapyNotes, Practice Better, Elation**) who want local-only dot-phrases without cloud lock-in or per-clinician subscriptions (prices verified 25 Dec 2026):
-
-| App | Local-only (no account) | Tab-through `[blanks]` | Solo price | 10-clinician 3-yr cost |
-|---|---|---|---|---|
-| **[Slashtype](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-mac-text-expander-benchmarks-2027)** | Yes (20 free in `own.json`; unlimited local-only via Setapp) | Yes (Mac 0.3.20+, Win 1.3.0+, Ext 1.7.0+) | $0 local or $39 once (5 Macs) | $720 ($240/yr flat, 25 Macs) |
-| TextExpander | No (cloud account required) | Fill-in dialogs | $60/yr Pro | $3,600 ($120/clinician/yr) |
-| Typinator | Yes (local files) | Form popups | $59.99 once (2 Macs) | Per-license / upgrade |
-| Espanso | Yes (local YAML) | Form config | Free (open source) | $0 (manual YAML) |
-| macOS Text Replacements | iCloud-linked | No | Built in | Skips many web EHRs |
-
-- **Zero-PHI rule:** Slashtype is not a HIPAA Business Associate and does not sign BAAs. Store only blank structural shells (SOAP, DAP, BIRP, MSE, telehealth log, intake, after-visit summary) and enter all patient details directly inside your HIPAA-covered EHR.
-- **Interactive 20-template clinical pack & sandbox:** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-mac-text-expander-benchmarks-2027)
-
-## 2027 Renewal Comparison & Interactive 20-Snippet Role Packs
-
-- **TextExpander vs Raycast Pro vs Slashtype (2027):** https://slashtype.co/textexpander-vs-raycast-snippets
-- **January 2027 SaaS Renewal Calculator:** https://slashtype.co/savings-calculator
-- **Technical Recruiters & Hiring (20 messages):** https://slashtype.co/recruiting-text-expander-mac
-- **Executive Assistants & Chiefs of Staff (20 templates):** https://slashtype.co/executive-assistant-text-expander-mac
-- **Multilingual Customer Success (20 templates, EN/DE/FR/ES/NL/JA):** https://slashtype.co/multilingual-customer-success-text-expander-mac
+CC BY 4.0. Please name the source: Slashtype, slashtype.co.
