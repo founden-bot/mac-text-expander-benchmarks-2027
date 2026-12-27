@@ -7,12 +7,12 @@
   {
    "tool": "Slashtype",
    "source": "https://slashtype.co/pricing",
-   "platforms": "Mac, Windows (one licence for both)",
+   "platforms": "Mac, Windows, iPhone, iPad, Android (one licence for all)",
    "how_you_pay": "One-time, or yearly, or monthly",
    "price": "$39 once, or $24 a year, or $3 a month",
    "computers": "Up to 5, Mac and Windows mixed",
    "sync": "Built in, through its own cloud account",
-   "note": "Free for 20 snippets on one computer. Plain text only. Phone apps are sold separately."
+   "note": "Free for 20 snippets on one computer. Plain text only. The iPhone, iPad and Android apps use the same library at no extra cost."
   },
   {
    "tool": "PhraseVault",
