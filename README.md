@@ -2,6 +2,8 @@
 
 21 text expanders for Mac, Windows, iPhone and Android: what each costs, how many computers one licence covers, and how snippets reach your other devices. Every price was read on the maker's own page on **27 December 2026**. The tool's name links to that page.
 
+- **Live on Google Workspace Marketplace (Gmail Add-on):** [Slashtype for Gmail](https://workspace.google.com/marketplace/app/slashtype_text_expander_and_canned_respo/531809974917) — 1-click canned responses in Gmail web & mobile, **compose-only permission (cannot read your mail)**, 20 free snippets with your Google account, 29 languages, synced to Mac, Windows & phones ([slashtype.co/gmail](https://slashtype.co/gmail?utm_source=github-readme)).
+
 **Who made this:** [Slashtype](https://slashtype.co/?utm_source=github&utm_medium=readme&utm_campaign=price-table), which is one of the tools in the table. Where another one fits better, the answers below say so. Found a mistake or a changed price? Open an issue and it is corrected.
 
 ## Short answers
