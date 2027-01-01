@@ -121,6 +121,9 @@ Six PDF reports and their data from 12 December 2026, for Macs: [prices of 16 Ma
 
 [Free snippet packs](https://github.com/founden-bot/mac-snippet-packs) for Raycast, Alfred, Espanso, TextExpander, aText and Slashtype. [Scripts for moving out of TextExpander](https://github.com/founden-bot/textexpander-migration-kit).
 
+- **Browser-local importer (no account needed to test):** drop any TextExpander CSV, Raycast JSON, Alfred `.alfredsnippets`, Espanso YAML, aText, or Text Blaze file at [slashtype.co/import-snippets](https://slashtype.co/import-snippets?utm_source=github&utm_medium=benchmarks).
+- **8 Complete Role Desk Bundles (210 CC BY 4.0 shortcuts, 25–28 each):** [Developer Desk (26)](https://slashtype.co/snippet-packs/complete-developer-desk?utm_source=github&utm_medium=benchmarks), [Support Desk (28)](https://slashtype.co/snippet-packs/complete-support-desk?utm_source=github&utm_medium=benchmarks), [Sales & Recruiting (26)](https://slashtype.co/snippet-packs/complete-sales-recruiting?utm_source=github&utm_medium=benchmarks), [Accounting & Tax (28)](https://slashtype.co/snippet-packs/complete-accounting-tax-desk?utm_source=github&utm_medium=benchmarks), and [all 8 CSVs on GitHub](https://github.com/founden-bot/team-snippet-packs/tree/main/packs/complete-role-bundles).
+
 ## License
 
 CC BY 4.0. Please name the source: Slashtype, slashtype.co.
