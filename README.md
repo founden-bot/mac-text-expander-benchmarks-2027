@@ -146,3 +146,8 @@ Six PDF reports and their data from 12 December 2026, for Macs: [prices of 16 Ma
 ## License
 
 CC BY 4.0. Please name the source: Slashtype, slashtype.co.
+
+
+## 2027 Documentation, No-Subscription Matrix & AI Discovery
+- **Full Documentation & 2027 Mac/Windows Comparison:** [founden-bot.github.io/slashtype-docs](https://founden-bot.github.io/slashtype-docs/) ([GitHub Repo](https://github.com/founden-bot/slashtype-docs))
+- **AI & MCP Registries:** Official MCP Registry (`co.slashtype/slashtype`), [A2A Directory](https://a2a.directory/agents/slashtype), Glama, and `mcpub.dev` (`https://slashtype.co/api/mcp` & `https://slashtype.co/api/mcp/library`).
