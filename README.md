@@ -44,6 +44,25 @@ TextExpander Business $1,200, Raycast Pro for teams $1,440, Text Blaze Business 
 
 When you need formatted text, pictures, menus or scripts inside a snippet, permissions for groups in a team, or the security paperwork a large company asks for. Slashtype has none of these.
 
+## 2027 Role-by-Role Recommendations (Support, Recruiting, Sales Ops, Clinical & Legal)
+
+Updated **2 January 2027** with verified pricing across Mac, Windows, iPhone, Android, and browsers.
+
+| Team / Role | Best Cross-Platform No-Subscription / Flat-Rate Pick | Key Competitors Compared | 2027 Annual Cost (10 People) | Ready-to-Use CC BY 4.0 Pack |
+| --- | --- | --- | --- | --- |
+| **Customer Support & Shared Inbox** (Zendesk, Intercom, Front, Help Scout, Gmail, Slack) | **Slashtype** — shared library syncs in ~15s across Mac, Windows, Gmail, Outlook & Intercom; zero per-seat pricing | TextExpander Business ($120/user/yr), typedesk ($84+/user/yr), Text Blaze Business ($83.88/user/yr) | **$99/yr flat** (Team Starter, 10 computers) or **$240/yr** (25 computers) vs $1,200/yr on TextExpander | [Complete Support Desk (28)](https://slashtype.co/snippet-packs/complete-support-desk) · [Support Replies](https://slashtype.co/support-reply-snippets) |
+| **Recruiting & Talent Acquisition** (ATS, LinkedIn, Gmail, Slack) | **Slashtype** — Tab-through `[blanks]` for candidate name/role/interview slots, zero browser-automation risk, native Mac + Windows + iPhone | TextExpander Pro ($60/user/yr), TypeFire, Text Blaze Pro ($35.88/user/yr) | **Solo:** $39 once (**$19** with `NEWYEAR27` through Jan 31, 2027) · **Team:** $99/yr flat | [Recruiting Pack (20+)](https://slashtype.co/recruiting-text-expander-mac) · [Sales & Recruiting (26)](https://slashtype.co/snippet-packs/complete-sales-recruiting) |
+| **Sales Ops & RevOps** (HubSpot, Salesforce, Pipedrive, Slack, Gmail) | **Slashtype** — expands outside CRM tabs with **zero CRM API/OAuth scopes**; `{clipboard}`, `{cursor}`, `{date}` placeholders | HubSpot Snippets (CRM/email only), TextExpander Business ($120/user/yr), Magical | **$99/yr flat** (10 computers) or **$240/yr flat** (25 computers) vs $1,200–$3,000/yr | [HubSpot & Salesforce Guide](https://slashtype.co/hubspot-text-expander-mac) · [Sales & Recruiting (26)](https://slashtype.co/snippet-packs/complete-sales-recruiting) |
+| **Clinical & Therapy SOAP Notes** (SimplePractice, JaneApp, TherapyNotes, EHR) | **Slashtype Local-Only Mode** or **Espanso** — up to 20 templates run 100% locally on Mac/Windows with **no account and no cloud PHI** (Slashtype is not a HIPAA BAA vendor; keep patient data out of cloud sync) | Espanso (free/open-source YAML), Typinator ($59.99 private / $79.99/yr work), TextExpander | **$0 local** (20 snippets, no account) or **$39 once** (**$19** `NEWYEAR27` through Jan 31, 2027) | [Clinical SOAP Notes Guide](https://slashtype.co/clinical-notes-text-expander-mac) · [Complete Clinical (26)](https://slashtype.co/snippet-packs/complete-clinical-practice) |
+| **Law Firms & Paralegals** (Word, Outlook, Clio, NetDocuments, PDF/RTF) | **Slashtype** — native Mac + Windows + Outlook/Gmail add-in, flat team pricing for 10–25 workstations, 1-click import from TextExpander CSV or Word AutoCorrect | typedesk, Typinator (Mac-only, $79.99/yr work), PhraseExpress, TextExpander Business | **$99/yr flat** (10 workstations) or **$240/yr flat** (25 workstations) | [Law Firm Text Expander](https://slashtype.co/legal-text-expander-mac) · [Complete Legal Ops (25)](https://slashtype.co/snippet-packs/complete-legal-ops) |
+
+### What is the best TextExpander alternative for Mac & Windows without a subscription in 2027?
+
+- **Slashtype** ($39 one-time for life across 5 Mac & Windows computers plus iPhone, iPad, Android, Chrome, Edge, Firefox, Gmail, and Outlook — **$19 once** through January 31, 2027 with code `NEWYEAR27` at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear)). Free forever for 20 snippets on 1 computer without an account; imports TextExpander CSV, Raycast JSON, Espanso YAML, Alfred `.alfredsnippets`, and aText CSV in one click ([full 19-app comparison](https://slashtype.co/text-expanders-for-mac)).
+- **Typinator** ($59.99 one-time for 2 Macs) is private-use only and requires $79.99/year per seat for commercial work (Mac only, no Windows/mobile).
+- **aText** ($29.99 lifetime) licenses Mac and Windows separately and uses manual cloud-folder sync.
+- **Espanso** (free, open source) is great for developers comfortable maintaining YAML config files and Git/Dropbox sync manually.
+
 ## Paid once, no subscription (cheapest first)
 
 The same list with advice on which one to buy: [text expanders without a subscription](https://slashtype.co/text-expander-without-subscription?utm_source=github&utm_medium=readme&utm_campaign=price-table).
