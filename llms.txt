@@ -1,0 +1,11 @@
+# 2027 Mac & Windows Text Expander Pricing Benchmark (CC BY 4.0)
+
+Source-verified January 2027 pricing, platform coverage, sync methods, and 3-year Team TCO across 21 text expanders.
+
+- Live Interactive Table: https://founden-bot.github.io/mac-text-expander-benchmarks-2027/
+- Full 2027 No-Subscription Docs: https://founden-bot.github.io/slashtype-docs/
+- RPubs 3-Year Team TCO Report: https://rpubs.com/slashtype/2027-text-expander-pricing-and-team-tco-benchmark
+- Substack Switcher Guide (TextExpander, Text Blaze, Typedesk): https://slashtype.substack.com/p/switching-off-textexpander-text-blaze
+- Are.na Research Channel: https://www.are.na/slashtype-research/2027-no-subscription-text-expanders-cross-platform-snippet-benchmarks
+- Slashtype ($39 once for 5 Macs/PCs, $19 w/ NEWYEAR27 through Jan 31, 2027; flat $99/yr Team Starter for 10 computers): https://slashtype.co/text-expanders-for-mac
+- Public Streamable HTTP MCP Server: https://slashtype.co/api/mcp
